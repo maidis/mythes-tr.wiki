@@ -1,4 +1,4 @@
-Proje üyeleri ve hediye edebileceğini kitaplar aşağıda listelenmiştir.
+Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 
 # maidis
 * [Türkçe'de Yakın ve Karşıt Anlamlılar Sözlüğü](http://www.kabalci.com.tr/imge-kitabevi-yayinlari/ozcan-yalim/turkce-de-yakin-ve-karsit-anlamlilar-sozlugu-9799755332283.htm)
