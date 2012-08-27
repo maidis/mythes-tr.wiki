@@ -21,3 +21,5 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Dexter Karanlıkta](http://www.dr.com.tr/Kitap/Dexter-Karanlikta/Jeff-Lindsay/Edebiyat/Roman/Korku-Gerilim/urunno=0000000352874)
 * [Harry Potter ve Sırlar Odası](http://www.dr.com.tr/Kitap/Harry-Potter-ve-Sirlar-Odasi/JK-Rowling/Edebiyat/Roman/Fantastik/urunno=0000000105931)
 * [Harry Potter ve Ölüm Yadigarları](http://www.dr.com.tr/Kitap/Harry-Potter-ve-Olum-Yadigarlari/JK-Rowling/Edebiyat/Roman/Fantastik/urunno=0000000247902)
+* [Temel Yüzme](http://www.dr.com.tr/Kitap/Temel-Yuzme/Ahmet-Bozdogan/Hobi/Spor-ve-Sporcular/Spor/urunno=0000000137692)
+* [Yüzme : Fizyoloji Mekanik Metod](http://www.pandora.com.tr/urun/yuzme-fizyoloji-mekanik-metod/92432)
