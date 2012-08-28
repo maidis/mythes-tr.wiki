@@ -62,31 +62,34 @@ Aşağıda katkı vermek isteyeceklerin yararlanabileceği bazı kaynaklar liste
 * [TDK Büyük Türkçe Sözlük](http://tdkterim.gov.tr/bts/)
 
 # Test
+Sözlüğe eşanlamlı kelimeler eklemek sizin için zor göründüyse daha basit ama yine aynı şekilde önemli olan test konusunda katkı vermeyi düşünebilirsiniz. Bunun için yapmanız gerekenler sözlüğün en son halini indirmek, indeks dosyasını üretmek ve ilgili dizine kopyalayarak LibreOffice üzerinde hem yazım hem de anlam yönünden bir hata olup olmadığını kontrol etmek.
 
-Sözlük için eşanlamlı kelimeler eklemek sizin için zor göründüyse daha basit ama yine aynı şekilde önemli olan test konusunda katkı vermeyi düşünebilirsiniz. Bunun için yapmanız gerekenler sözlüğün en son halini indirmek, indeks dosyasını üretmek ve ilgili dizine kopyalama yaparak LibreOffice üzerinde hem yazım hem de anlam yönünden bir hata olup olmadığını kontrol etmek. Bulduğunuz hataları proje sayfasındaki durum takip sistemi üzerinden [anlam hatası](https://github.com/maidis/mythes-tr/issues?labels=anlam+hatas%C4%B1) veya [yazım hatası](https://github.com/maidis/mythes-tr/issues?labels=yaz%C4%B1m+hatas%C4%B1) etiketlerini kullanarak bildirebilirsiniz. Bir kelime için yeterli eşanlamlı kelime olmadığını düşündüğünüzde de [iyileştirme](https://github.com/maidis/mythes-tr/issues?labels=iyile%C5%9Ftirme) etiketiyle yeni önerilerinizi gönderebilirsiniz.
+Bulduğunuz hataları proje sayfasındaki durum takip sistemi üzerinden [anlam hatası](https://github.com/maidis/mythes-tr/issues?labels=anlam+hatas%C4%B1) veya [yazım hatası](https://github.com/maidis/mythes-tr/issues?labels=yaz%C4%B1m+hatas%C4%B1) etiketlerini kullanarak bildirebilirsiniz.
 
-En son halini test etmek isterseniz indeksi ikinci yazıda anlatıldığı biçimde kendiniz oluşturmalısınız. Bunu yapmak istemezseniz düzenli aralıklarla güncellenecek olan [arşiv dosyalarını](https://github.com/maidis/mythes-tr/downloads) da kullanabilirsiniz.
+Bir kelime için yeterli eşanlamlı kelime olmadığını düşündüğünüzde de [iyileştirme](https://github.com/maidis/mythes-tr/issues?labels=iyile%C5%9Ftirme) etiketiyle yeni önerilerinizi gönderebilirsiniz.
+
+Sözlüğün en son halini test etmek isterseniz indeksi kendiniz oluşturmalısınız. Bunu yapmak istemezseniz düzenli aralıklarla güncellenecek olan [arşiv dosyalarını](https://github.com/maidis/mythes-tr/downloads) da kullanabilirsiniz.
 
 # Tanıtım
-
 Böyle bir projeye başlandığından daha çok kişinin haberdar olması için günlüğünüz veya sosyal ağlardaki hesaplarınız üzerinden tanıtım yazıları yazabilirsiniz. Böylece hem proje daha çok katkıcı bulabilir hem de böyle bir sözlüğe ihtiyacı olanlar ilerleyen zamanda ortaya çıkacak sözlükten yararlanabilir.
 
 # Paketleme
-
 Sözlükteki kelimeler binli sayılara ulaştığı zaman paketleme konusu da düşünülmeli. Türkçe eşanlamlı kelimeler sözlüğü hem GNU/Linux dağıtımlarının depolarına eklenmeli hem de Windows kullanıcılarının da kolayca kullanabilmesi için [LibreOffice eklentisi](http://extensions.libreoffice.org/extension-center) biçiminde paketlenmeli.
 
-Depoya indeks dosyası bulundurmayı düşünmüyorum. Çünkü bunu yaparsak her seferinde depoda sözlük ve indeksi eşzamanlamak gerekecek. İndeks dosyasını sadece arşive eklemeyi düşünüyorum. Hatta make veya cmake kullanılarak derleme ve kurulum işlemlerinin de kullanıcının sisteminde gerçekleştirilmesi sağlanabilir. Bu paketçilerin de işini kolaylaştıracaktır.
+Depoda indeks dosyası bulunmamaktadır. Çünkü bu dosya bulunsaydı sözlüğe tek bir yeni kelime bile eklense her seferinde depoda sözlük ve indeksi eşzamanlamak gerekecekti. İndeks dosyası sadece arşivlere eklenmektedir. Hatta ileride make veya cmake kullanılarak derleme ve kurulum işlemlerinin de kullanıcının sisteminde gerçekleştirilmesi sağlanabilir. Bu paketçilerin de işini kolaylaştıracaktır.
 
 # Maddi Destek
-
-Projede kişilerden gelecek maddi desteğe sıcak bakmıyorum. İleride benden başka kişiler de projeye katıldığında gerekirse bu konuyu tekrar gözden geçirebiliriz. Yine de kişisel olarak maddi anlamda bir şeyler yapmayı çok istiyorsanız yukarıda bahsi geçen sözlükleri ve dilbilgisi, programlama, yapay zeka hakkında çeşitli kitaplar hediye edebilirsiniz projedeki kişilere. Bunun için [projenin vikisinde](https://github.com/maidis/mythes-tr/wiki) bir istek listesi açılabilir.
+Projede kişilerden gelecek maddi desteğe pek sıcak bakılmamaktadır. Yine de kişisel olarak maddi anlamda bir şeyler yapmayı çok istiyorsanız projedeki kişilere yukarıda bahsi geçen sözlükleri ve dilbilgisi, programlama, yapay zeka hakkındaki çeşitli kitapları hediye edebilirsiniz. Projedeki kişileri ve hediye edebileceğiniz kitapları [Kitap İstek Listesi](https://github.com/maidis/mythes-tr/wiki/Kitap%C4%B0stekListesi)'nden görebilirsiniz.
 
 # İletişim
+En önemli katkı alanı iletişimdir. Doğru kişi ve kurumlarla etkili iletişim bu projenin başarısını büyük oranda etkileyecektir. İletişim süreçleri sonunda projeye muazzam maddi destek, iş gücü desteği ve veri kaynağı desteği kazandırılabilir.
 
-En önemli katkı alanını sona bıraktığımdan emin olabilirsiniz. Doğru kişi ve kurumlarla etkili iletişim bu projenin başarısını büyük oranda etkileyecektir diye düşünüyorum. İletişim süreçleri sonunda projeye muazzam maddi destek, iş gücü desteği ve veri kaynağı desteği kazandırabiliriz.
+Maddi destek olarak [Fatih Projesi](http://fatihprojesi.meb.gov.tr/) düşünülebilir. Oluşturacağımız eş anlamlı kelimeler sözlüğü hem öğrencilerin kullanacağı özgür ofis yazılımlarında yer alacak hem de istenirse küçük değişikliklerle doğrudan bir sözlük uygulamasına dahil edilebilir. Fatih Projesi hakkında bir şeyler yapabileceğinizi düşünüyorsanız [şu kayıtta](https://github.com/maidis/mythes-tr/issues/1) belirtebilirsiniz. Maddi destek sağlayacak başka yerler de bulunmaya çalışılabilir.
 
-Maddi destek olarak [Fatih Projesi](http://fatihprojesi.meb.gov.tr/) geliyor aklıma ilk olarak. Oluşturacağımız eş anlamlı kelimeler sözlüğü hem öğrencilerin kullanacağı özgür ofis yazılımlarında yer alacak hem de istenirse küçük değişikliklerle doğrudan bir sözlük uygulamasına da dahil edilebilir. Fatih Projesi hakkında bir şeyler yapabileceğinizi düşünüyorsanız [şu kayıtta](https://github.com/maidis/mythes-tr/issues/1) belirtebilirsiniz. Maddi destek sağlayacak başka yerler de şu an aklıma gelmiyor. Sizin geliyorsa bunları belirtmekten çekinmeyiniz.
+İş gücü desteği alabileceğimiz pek çok yer var:
+* Özgür yazılım toplulukları ([LibreOffice Türkiye](http://tr.libreoffice.org/), [Özgürlükİçin](http://www.ozgurlukicin.org/), [Pardus-Linux.Org](http://www.pardus-linux.org/), [Ubuntu Türkiye](http://www.ubuntu-tr.net/)...)
+* Üniversitelerin bilgisayar ve edebiyatla ilgili bölümleri
+* Edebiyat toplulukları
+* [Doğal dil işleme grupları](https://www.google.com.tr/search?q=do%C4%9Fal+dil+i%C5%9Fleme+grubu)
 
-İş gücü desteği alabileceğimiz pek çok yer var. Özgür yazılım toplulukları ([LibreOffice Türkiye](http://tr.libreoffice.org/), [Özgürlükİçin](http://www.ozgurlukicin.org/), [Pardus-Linux.Org](http://www.pardus-linux.org/), [Ubuntu Türkiye](http://www.ubuntu-tr.net/)...), üniversitelerin bilgisayar ve edebiyatla ilgili bölümleri, edebiyat toplulukları, [doğal dil işleme grupları](https://www.google.com.tr/search?q=do%C4%9Fal+dil+i%C5%9Fleme+grubu)... Epey bir iş gücüne ihtiyacımız olacak. Basit bir hesapla bunu gözler önüne sereyim. Yaklaşık 70 bin kelimelik bir eşanlamlı kelimeler sözlüğü oluşturacağız. Projeye yapabileceğim en büyük kelime katkısı en iyi ihtimalle ortalama günde bir kelime olacaktır. Bu hızla bu sözlüğün kaç yılda tamamlanacağı ise şöyle hesaplanabilir: 70.000 / 365 = 192 yıl. O kadar daha yaşayacağımı hiç zannetmiyorum. Bu üç haneli yılı tek haneliye çevirmek için ne kadar katkıcıya ihtiyaç olduğu ortada.
-
-Veri kaynağı desteği her şeyin seyrini değiştirebilecek güçte. Şu ana kadar yapılmış çalışmaları kullanmak için izin alabilirsek her şeye sıfırdan başlamamış oluruz. Bu da bizi epey bir önden başlatmış olur. Şimdi burada tek tek isimlerini anmak yerine doğrudan projenin [durum takip sistemine](https://github.com/maidis/mythes-tr/issues) kayıt açmaya başladım. İlgili kayıtlar üzerinden göz atabilirsiniz.
+Veri kaynağı desteği her şeyin seyrini değiştirebilecek güçte. Şu ana kadar yapılmış çalışmaları kullanmak için izin alabilirsek her şeye sıfırdan başlamamış oluruz. Bu da bizi epey bir önden başlatmış olur.
