@@ -53,6 +53,7 @@ Aşağıda katkı vermek isteyeceklerin yararlanabileceği bazı kaynaklar liste
 ### Çevrimiçi Türkçe Eşanlamlı kelimeler sözlüğü
 * [Türk Dil Kurumu Eş ve Yakın Anlamlı Kelimeler Sözlüğü](http://www.tdk.gov.tr/index.php?option=com_esanlamlar)
 * [Dokuz Eylül Üniversitesi Dilbilim Bölümü Eş ve Yakın Anlamlı Kelimeler Sözlüğü](http://nlpapps.cs.deu.edu.tr/esveyakin/)
+* [bilgiSözlük](http://sozluk.bilgiportal.com/)
 
 ### Diğer çevrimiçi sözlükler
 * [Vikisözlük](http://tr.wiktionary.org/)
