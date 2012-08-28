@@ -10,24 +10,36 @@ Bilgisayar dünyasıyla pek içli dışlı olmayan ama Türkçe ile ilgili oldu�
 Katkıcılar form aracılığıyla istedikleri zaman eş anlamlı kelime girişi yapar ve projeden sorumlu olan kişi de belli aralıklarla elektronik tabloyu kontrol ederek buraya eklenmiş kelimeleri ana sözlüğe geçirir ve sonrasında da elektronik tablodaki ana sözlüğe eklenmiş girdileri siler.
 
 ## Proje Sayfasından Kayıt Açarak
-Aklıma gelen son yöntem de katkı vermek isteyenlerin proje sayfası üzerinden [kayıt açması](https://github.com/maidis/mythes-tr/issues). Buradan çeşitli kelimeler için düzenlenmiş haldeki dosyalarını gönderebilirler. Bunlar da proje deposuna yazma hakkı olan kişi veya kişilerce kontrol edilip ana sözlük dosyasına eklenebilir.
+Kelime katkısı vermek isteyenlerin için en iyi yöntemlerden biri proje sayfası üzerinden [kayıt açmaktır](https://github.com/maidis/mythes-tr/issues). Buradan çeşitli kelimeler için düzenlenmiş haldeki dosyalar gönderilebilir. Bunlar da proje deposuna yazma hakkı olan kişi veya kişilerce kontrol edilip ana sözlük dosyasına eklenebilir.
 
 ### Yöntemler
-Önümüzde bir yol haritası olabilmesi ve çalışmaların birbirini tekrar eder yapıya düşmemesi için bir kelime listesine ihtiyacımız olacak. Elimde yaklaşık 70 bin kelimelik bir liste var. Bu dosya üzerinde küçük birkaç çalışma daha yapıp [veriler dizinine](https://github.com/maidis/mythes-tr/tree/master/veriler) ekleyeceğim. Bu kelime listesi sayesinde gönüllüler, üzerinde çalışmak istedikleri kelime aralıklarını belirtebilir ve aynı kelimeler üzerinde başka kimseler de aynı anda çalışmamış olur. Eşanlamlıları yazılan kelimeler de tamamen listeden çıkarılarak ilerleme gözlenebilir.
+Önümüzde bir yol haritası olabilmesi ve çalışmaların birbirini tekrar eder yapıya düşmemesi için bir kelime listesi kullanılmaktadır. Elimizde yaklaşık 90 bin kelimelik bir liste vardır. Bu kelime listesi sayesinde gönüllüler, üzerinde çalışmak istedikleri kelime aralıklarını belirtebilir ve aynı kelimeler üzerinde başka kimseler de aynı anda çalışmamış olur. Eşanlamlıları yazılan kelimeler de tamamen listeden çıkarılarak ilerleme gözlenebilir.
 
-Veriler dizinine ayrıca yararlanılabilecek başka kaynaklar da eklenebilir. Benzer bir düşüncenin sonuçları doğal dil işleme grubu Kemik'in [Veri Kümelerimiz](http://www.kemik.yildiz.edu.tr/?id=28) sayfasında görülebilir.
+Veriler dizininde ayrıca yararlanılabilecek başka kaynaklar da yer almaktadır. Benzer bir düşüncenin sonuçları doğal dil işleme grubu Kemik'in [Veri Kümelerimiz](http://www.kemik.yildiz.edu.tr/?id=28) sayfasında görülebilir.
 
-Proje sayfasında yer alan ikinci dizinse [betikler](https://github.com/maidis/mythes-tr/tree/master/betikler) isminde. Burada sözlük veritabanını düzenlemek veya farklı biçimlere çevirmek için küçük araçlar ve çevrimiçi sözlüklerden yararlanmak için kullanmamızın doğru olup olmayacağı hakkında tereddütlerimin olduğu indirme araçları yer alabilir ileride.
+Proje sayfasında yer alan ikinci dizinse [betikler](https://github.com/maidis/mythes-tr/tree/master/betikler)'dir. Burada sözlük veritabanını düzenlemek veya farklı biçimlere çevirmek için küçük araçlar ve çevrimiçi sözlüklerden yararlanmak için indirme araçları bulunabilir.
 
 ### Süreç
 Sözlüğün bu en son halini test etmek isteyenler proje sayfasındaki [şu arşiv dosyasını](https://github.com/downloads/maidis/mythes-tr/th_tr_TR_v2.tar.gz) indirebilir. Arşivi indirip açtıktan sonra içinden çıkan th_tr_TR_v2.dat ve th_tr_TR_v2.idx dosyalarını /usr/share/mythes dizinine kopyalamanız gerekiyor. Daha sonra sözlüğü LibreOffice ve diğer uyumlu ofis araçlarıyla kullanabilirsiniz. Tüm bunların öncesinde dağıtımınızın deposundan mythes paketini yüklediğinizden ve kullanacağınız uygulamada mythes'i etkinleştirdiğinizden emin olunuz.
 
-Sözlüğün kesinlikle kullanılabilecek seviyede olmadığını da lütfen unutmayınız. Otomatik yöntemlerle oluşturulduğu için binlerce hatta on binlerce hata barındırıyor olabilir şu anda. Bunları düzeltmek de projeye katkı vereceklerin elinde. Daha önce söylediğim gibi tek başıma en fazla yılda 300 - 400 kelime ekleyebilir veya düzenleyebilirim. Tek başıma yıllarca böyle emek isteyen bir proje üzerinde çalışmak için de motivasyonum olacağını zannetmiyorum.
+Sözlüğün kesinlikle kullanılabilecek seviyede olmadığını da lütfen unutmayınız. Otomatik yöntemlerle oluşturulduğu için binlerce hatta on binlerce hata barındırıyor olabilir şu anda.
 
-Sonunda projenin deposuna [kelime-listesi.txt](https://raw.github.com/maidis/mythes-tr/master/veriler/kelime-listesi.txt) dosyasını ekledim. Buradan kelime aralıkları seçip bu kelimelerin eşanlamlılarının çıkarılmasına yardım edebilirsiniz. Üzerinde çalışmak istediğiniz kelime aralığına karar verdikten sonra [durum takip sistemini](https://github.com/maidis/mythes-tr/issues) kontrol edin. Başka biri bu kelime aralığı (ör: gıpta kelimesinden gidiş kelimesine kadar olan kelimeler) üzerinde çalışıyorsa başka bir kelime aralığı seçmeniz gerekmekte. Kimsenin üzerinde çalışmadığı bir kelime aralığı seçtiğinize emin olduktan sonra bu kelime aralığınını diğer katkıcılara bildirmek için bir kayıt açınız. Çalışmalarınızı yaparken [th_tr_TR_v2.dat](https://raw.github.com/maidis/mythes-tr/master/th_tr_TR_v2.dat) dosyası üzerinde çalışınız. Otomatik eklemelerden gelenler az da olsa işinize yarayacaktır. Burada yazılı ve çevrimiçi kaynaklardan yararlanarak eksik eşanlamlıları eklemeniz, yanlış yazılmış kelimeleri düzeltmeniz ve bir kelimenin eş anlamlısı olmayan kelimeleri silmeniz gerekmekte. Bunları yaptıktan sonra eşanlamlı kelimeleri anlam gruplarına ayırmalısınız ve her anlam grubunun sözcük türünü belirtmelisiniz. Tüm bunları yaptıktan sonra çalışmanızı içeren kısımları açtığınız kayda ekleyebilirsiniz. Ben de bunları son bir kontrol ederek ana sözlük dosyasına yazacağım. Sonra üzerinde çalıştığınız kelime aralığını kelime-listesi.txt dosyasından sileceği. Kaydı çözüldü olarak kapatacağım ve isminizi [THANKS](https://raw.github.com/maidis/mythes-tr/master/THANKS) dosyasına yazacağım. Süreç kabaca böyle. Lütfen anlamadığınız veya size mantıksız gelen kısımları bildirin.
+[kelime-listesi.txt](https://raw.github.com/maidis/mythes-tr/master/veriler/kelime-listesi.txt) dosyasından kelime aralıkları seçip bu kelimelerin eşanlamlılarının çıkarılmasına yardım edebilirsiniz.
+
+Üzerinde çalışmak istediğiniz kelime aralığına karar verdikten sonra [durum takip sistemini](https://github.com/maidis/mythes-tr/issues) kontrol edin. Başka biri bu kelime aralığı (ör: gıpta kelimesinden gidiş kelimesine kadar olan kelimeler) üzerinde çalışıyorsa başka bir kelime aralığı seçmeniz gerekmektedir. Kimsenin üzerinde çalışmadığı bir kelime aralığı seçtiğinize emin olduktan sonra bu kelime aralığınını diğer katkıcılara bildirmek için bir kayıt açınız.
+
+Çalışmalarınızı yaparken [th_tr_TR_v2.dat](https://raw.github.com/maidis/mythes-tr/master/th_tr_TR_v2.dat) dosyası üzerinde çalışınız. Burada yer alan ve otomatik eklemelerle gelen eş anlamlı kelimeler az da olsa işinize yarayacaktır.
+
+Burada yazılı ve çevrimiçi kaynaklardan yararlanarak eksik eşanlamlıları eklemeniz, yanlış yazılmış kelimeleri düzeltmeniz ve bir kelimenin eş anlamlısı olmayan kelimeleri silmeniz gerekmektedir. Bunları yaptıktan sonra eşanlamlı kelimeleri anlam gruplarına ayırmalısınız (örneğin aba hem abla veya anne anlamında hem de bir giyecek türü anlamındadır, bu yüzden aba'nın iki farklı anlam grubu vardır) ve her anlam grubunun sözcük türünü (ör: isim için noun, fiil için verb, sıfat için adj ve zarf için adv) belirtmelisiniz.
+
+Tüm bunları yaptıktan sonra çalışmanızı içeren kısımları açtığınız kayda ekleyebilirsiniz. Projeden yetkili biri de bunları son bir kontrol ederek ana sözlük dosyasına yazacaktır.
+
+Sonra üzerinde çalıştığınız kelime aralığı kelime-listesi.txt dosyasından silinecektir ve Kayıt çözüldü olarak kapatılacaktır.
+
+En sonunda da isminiz [THANKS](https://raw.github.com/maidis/mythes-tr/master/THANKS) dosyasına yaptığınız işle birlikte yazılacaktır.
 
 ## Yararlanılabilecek Kaynaklar
-Bu alt başlıkta son olarak katkı vermek isteyeceklerin yararlanabileceği kaynaklardan bahsetmek istiyorum:
+Aşağıda katkı vermek isteyeceklerin yararlanabileceği bazı kaynaklar listelenmiştir:
 
 ### Basılı kitaplar
 * [Türkçe'de Eş ve Karşıt Anlamlılar Sözlüğü](http://books.google.com.tr/books?id=chVmAAAAMAAJ)
