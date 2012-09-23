@@ -13,7 +13,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Kaliteli Yazılım nasıl Geliştirilir?](http://www.dr.com.tr/Kitap/Kaliteli-Yazilim-nasil-Gelistirilir-?/Hakan-Atbas/Egitim-Basvuru/Bilgisayar/urunno=0000000402741)
 * [Dijital Oyunlarda Şiddet](http://www.dr.com.tr/Kitap/Dijital-Oyunlarda-Siddet/Deniz-Yengin/Egitim-Basvuru/Bilgisayar/urunno=0000000403483)
 * [C++ Programlama Dili](http://www.dr.com.tr/Kitap/C-Programlama-Dili/Mustafa-Dikici/Egitim-Basvuru/Bilgisayar/urunno=0000000379638)
-* [Nokia Uygulama Geliştirme](http://www.dr.com.tr/Kitap/Nokia-Uygulama-Gelistirme/Ray-Rischpater/Egitim-Basvuru/Bilgisayar/urunno=0000000366572)
 * [Haber Çeviri Teknikleri (İngilizce-Türkçe)](http://www.dr.com.tr/Kitap/Haber-Ceviri-Teknikleri-Ingilizce-Turkce-/Aynur-Ozgur-Tattersall/Foreign-Languages/Language/Grammar-and-Vocabulary/urunno=0000000393339)
 * [İngilizce Çeviri Kılavuzu](http://www.dr.com.tr/Kitap/Ingilizce-Ceviri-Kilavuzu-key/Ismail-Boztas/Foreign-Languages/Language/Phrase-Book-and-Language/urunno=0000000168852)
 * [Yüzüklerin Efendisi - Tek Cilt Özel Basım](http://www.dr.com.tr/Kitap/Yuzuklerin-Efendisi-Tek-Cilt-Ozel-Basim/JRR-Tolkien/Edebiyat/Roman/Fantastik/urunno=0000000113094)
