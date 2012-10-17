@@ -22,3 +22,4 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Harry Potter ve Ölüm Yadigarları](http://www.dr.com.tr/Kitap/Harry-Potter-ve-Olum-Yadigarlari/JK-Rowling/Edebiyat/Roman/Fantastik/urunno=0000000247902)
 * [Temel Yüzme](http://www.dr.com.tr/Kitap/Temel-Yuzme/Ahmet-Bozdogan/Hobi/Spor-ve-Sporcular/Spor/urunno=0000000137692)
 * [Yüzme : Fizyoloji Mekanik Metod](http://www.pandora.com.tr/urun/yuzme-fizyoloji-mekanik-metod/92432)
+* [Yalnızca Eğlenmek İçin](http://www.dr.com.tr/Kitap/Yalnizca-Eglenmek-Icin/David-Diamond/Edebiyat/Dunya-Gunluk-Ani/urunno=0000000185440)
