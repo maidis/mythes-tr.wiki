@@ -32,3 +32,7 @@ Kitap almakla ve daha sonra da bana kargolamakla uğraşmak istemiyorsanız da h
 
 # buraya-sizin-isminiz
 * [buraya-istediğiniz-kitap](http://www.example.com)
+
+**İletişim bilgileri**
+
+Kitapların size nasıl ulaştırılabileceğinin bilgisi.
