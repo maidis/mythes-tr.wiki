@@ -26,7 +26,7 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 
 **İletişim bilgileri**
 
-Kitapları alıp doğrudan bana göndermek isterseniz kitapları [Google+ profilimden](https://plus.google.com/u/0/113435503145887565355/about) edinebileceğiniz ev adresime gönderebilirsiniz. Buradaki bilgiler sadece sınırlı erişime açık olduğundan eğer adresi göremezseniz adresimi öğrenmek için bir e-posta gönderebilirsiniz. E-posta adresimi biliyorsanız doğrudan onu kullanabilirsiniz. Bilmiyorsanız da Google+ profil sayfamdaki _Anıl adlı kullanıcıya e-posta gönder_ bağlantısını kullanabilirsiniz.
+Kitapları alıp doğrudan bana göndermek isterseniz kitapları [Google+ profilimden](https://plus.google.com/u/0/113435503145887565355/about) edinebileceğiniz ev adresime gönderebilirsiniz. Buradaki bilgiler sadece sınırlı erişime açık olduğundan eğer adresi göremezseniz adresimi öğrenmek için bir e-posta gönderebilirsiniz. E-posta adresimi biliyorsanız doğrudan onu kullanabilirsiniz. Bilmiyorsanız da Google+ profil sayfamdaki _Anıl adlı kullanıcıya e-posta gönder_ bağlantısını kullanabilirsiniz. Bunun için de bir Google hesabınızın olması gerekiyor ama, en iyisi doğrudan e-posta adresimi de yazayım: ozbekanil at gmail.com
 
 Kitap almakla ve daha sonra da bana kargolamakla uğraşmak istemiyorsanız da hediye etmek istediğiniz kitabın parasını bana gönderebilir ve beni durumdan haberdar edebilirsiniz. Bunun için [şuradaki banka hesabını](http://anilozbek.blogspot.com/2012/09/satn-alma-bilgileri.html), PayPal veya Google Wallet'i kullanabilirsiniz. PayPal ve Google Wallet için bağlantı vermememden de anlayacağınız üzere şu an onlardaki işlemi bilmiyorum. Siz biliyorsanız sorun yok ya da benim kendi kendime öğrenmemi bekleyebilirsiniz.
 
