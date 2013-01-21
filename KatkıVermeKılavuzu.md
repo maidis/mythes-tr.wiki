@@ -3,12 +3,6 @@ mythes-tr ile Microsoft Word ve benzeri ticari ofis yazılımlarında yer alan T
 Bu amaç ancak gelecek katkılarla gerçekleştirilebilir. Aşağıda mythes-tr'ye hangi alanlarda nasıl katkı verebileceğinizi öğrenebilirsiniz.
 
 # Kelime Katkısı
-## Otomatik Form Aracılığıyla
-Bilgisayar dünyasıyla pek içli dışlı olmayan ama Türkçe ile ilgili olduğundan katkı vermek isteyenler için Google'nin ofis araçlarıyla oluşturulmuş [basit bir form](https://docs.google.com/spreadsheet/viewform?formkey=dEx0cFRNX29oRnBEWDlKU3JQMlBiU3c6MQ) ve buradaki girdilerden oluşturulmuş [bir elektronik tablo](https://docs.google.com/spreadsheet/ccc?key=0AtGEUIK8SxtJdEx0cFRNX29oRnBEWDlKU3JQMlBiU3c) hazırlanmıştır. Biraz elle biraz da otomatik olarak buradaki verilerden gerekli şekilde biçimlendirilmiş sözlük elde edilebiliyor. Yalnız burada bir sınırlamaya gidilerek sadece üç anlam grubu oluşturulabilmesi ayarlanmıştır. Bundan daha çoğu için alternatif yöntemlerden birinin tercihi daha mantıklıdır. Bu yöntem en basiti olmakla birlikte en pratiği değildir. Yapabiliyorsanız diğer yöntemleri tercih etmeniz tavsiye edilir.
-
-### Süreç
-Katkıcılar form aracılığıyla istedikleri zaman eş anlamlı kelime girişi yapar ve projeden sorumlu olan kişi de belli aralıklarla elektronik tabloyu kontrol ederek buraya eklenmiş kelimeleri ana sözlüğe geçirir ve sonrasında da elektronik tablodaki ana sözlüğe eklenmiş girdileri siler.
-
 ## Proje Sayfasından Kayıt Açarak
 Kelime katkısı vermek isteyenlerin için en iyi yöntemlerden biri proje sayfası üzerinden [kayıt açmaktır](https://github.com/maidis/mythes-tr/issues). Buradan çeşitli kelimeler için düzenlenmiş haldeki dosyalar gönderilebilir. Bunlar da proje deposuna yazma hakkı olan kişi veya kişilerce kontrol edilip ana sözlük dosyasına eklenebilir.
 
