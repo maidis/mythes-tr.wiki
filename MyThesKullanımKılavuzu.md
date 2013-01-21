@@ -15,7 +15,7 @@ MyThes ilk olarak [OpenOffice.org](http://www.openoffice.org/lingucomponent/thes
 
 # Eşanlamlılar Sözlüğünün Basitçe Kontrolü
 
-MyThes oluşturduğunuz eşanlamlılar sözlüğünü test etmek için basit bir uygulama ile birlikte gelmektedir. Görebildiğim kadarıyla her dağıtımda bu uygulama MyThes paketine dahil edilmiş değil. Bu yüzden kaynak koddan derleme yapmanız gerekebilir. Bunun için arşivi açıp ./configure ve make komutlarını vermeniz yeterli. Uygulamayı çalıştırmak içinse aşağıdakine benzer bir komut kullanabilirsiniz.
+MyThes oluşturduğunuz eşanlamlılar sözlüğünü test etmek için basit bir uygulama ile birlikte gelmektedir. Kullandığınız dağıtımda bu uygulama MyThes paketine dahil edilmemişse kaynak koddan derleme yapmanız gerekebilir. Bunun için arşivi açıp ./configure ve make komutlarını vermeniz yeterli. Uygulamayı çalıştırmak içinse aşağıdakine benzer bir komut kullanabilirsiniz.
 
     ./example th_tr_TR_v2.idx th_tr_TR_v2.dat kontrolet.lst
 
