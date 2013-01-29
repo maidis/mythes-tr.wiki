@@ -30,6 +30,20 @@ Burada diğer diller için benzer projeler hakkında bilgi bulabilirsiniz.
 
 * [mythes-it](http://linguistico.sourceforge.net/pages/thesaurus_italiano.html): Linguistico is a linguistics tools project based on Italian language. Tools are: dictionaries, thesaurus, words definitions, scripts, programs, ... For: OpenOffice.org LibreOffice ThunderBird Mozilla FireFox - MySpell MyThes Aspell HunSpell 26000 kelime son güncellenme 2008 Lisansı AGPLv3
 
-* [mythes-lb](https://spellchecker.lu/): Luxembourgish thesaurus. 9000 kelime son güncelleme 2010 lisansı EUPL 1.1
+* [mythes-lb](https://spellchecker.lu/): Luxembourgish thesaurus. 9000 kelime son güncelleme 2010 lisansı EUPL 1.1 Mobil uygulamalar da var, kaynak kodlarına bakılıp yararlanılabilir.
 
- 
+* [mythes-lv](http://dict.dv.lv/): linguistic resources of open source OpenOffice.org, Firefox, Thunderbird, Mac OS X, etc. Son güncelleme 2011 Lisansı LGPLv2+
+
+* [mythes-mi](http://papakupu.maori.nz/): The purpose of Te Papakupu Māori software project is to bring as much knowledge about te reo Māori to as many technology projects possible and ultimately back to Māori. Lisansı Public Domain Son güncelleme 2008
+
+* [mythes-nb](http://spell-norwegian.alioth.debian.org/): project for providing freely available dictionaries, spell- and grammar checking systems for Norwegian bokmål and nynorsk. This project is a continuation of the good work done previously by Rune Kleveland, and is the source of all the freely available spell checking systems for these languages. Currently, support for ispell, aspell and myspell is included. Güncellenme 2012 Lisansı GPLv2+ Kelime: 13000
+
+* [mythes-ne](): Nepali Thesaurus for LibreOffice/OpenOffice.org lisansı: LGPLv2
+
+* [mythes-nl](http://data.opentaal.org/opentaalbank/thesaurus/): OpenThesaurus is open source synoniemen software. Güncellenme 2013 lisansı: BSD veya CC-BY kelime: 131000
+
+* [mythes-nn](http://spell-norwegian.alioth.debian.org/): project for providing freely available dictionaries, spell- and grammar checking systems for Norwegian bokmål and nynorsk. This project is a continuation of the good work done previously by Rune Kleveland, and is the source of all the freely available spell checking systems for these languages. Currently, support for ispell, aspell and myspell is included. Güncellenme 2012 Lisansı GPLv2+ Kelime: 35
+
+
+
+
