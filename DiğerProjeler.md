@@ -1,16 +1,35 @@
 Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirsiniz.
 
 | Proje Adı        | Dil  |Açıklama      | Notlar | Son Güncellenme Tarihi | Kelime Sayısı | Lisansı |
-| ---------------- |------|:------------:| -------|------------------------|---------------|---------|
-| col 3 is         |      |right-aligned | $1600  |                        |               |         |
-| col 2 is         |      |centered      |   $12  |                        |               |         |
-| zebra stripes    |      |are neat      |    $1  |                        |               |         |
+| ---------------- |------|--------------| -------|------------------------|---------------|---------|
+| [mythes-bg](http://sourceforge.net/projects/bgoffice/)         |  Bulgarca | The goal of this project is to provide spell check, grammar check and hyphenation for Bulgarian language for Open Source products such as OpenOffice.org, aspell, ispell etc.     |     |       2006      |  | GPLv2+ LGPLv2+ MPLv1.1  |
+| [mythes-ca](http://www.softcatala.org/wiki/Projectes/Openthesaurus-ca)        |  Katalanca | The aim of this project is to create a dictionary of synonyms, antonyms and related words that can be consulted freely with the web browser and also from other programs.     |     |       2009      | 8000 | GPL+  |
+| [mythes-cs](http://pkgs.fedoraproject.org/repo/pkgs/mythes-cs/thes_cs_CZ_v2.zip/7f9c85b104db4cc6a719b3aab8c69a10/)          |  Çekçe |   Czech Thesaurus for LibreOffice/OpenOffice.org   |  Bir proje sayfası bulunmuyor.   |            | 13000 | BSD  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
 
-* [mythes-bg](http://sourceforge.net/projects/bgoffice/): The goal of this project is to provide spell check, grammar check and hyphenation for Bulgarian language for Open Source products such as OpenOffice.org, aspell, ispell etc. Eş anlamlılar sözlüğünün arşivi 2006 yılında oluşturulmuş. Lisansı GPLv2+ veya LGPLv2+ veya MPLv1.1
-
-* [mythes-ca](http://www.softcatala.org/wiki/Projectes/Openthesaurus-ca): The aim of this project is to create a dictionary of synonyms, antonyms and related words that can be consulted freely with the web browser and also from other programs. En son sürümü 2009'da çıkmış, 8000 kelime içeriyor. Lisansı GPL+
-
-* [mythes-cs](http://pkgs.fedoraproject.org/repo/pkgs/mythes-cs/thes_cs_CZ_v2.zip/7f9c85b104db4cc6a719b3aab8c69a10/): Bir proje sayfası bulunmuyor. 13000 kelime içeriyor. Lisansı BSD
 
 * [mythes-da](http://synonym.oooforum.dk/): OpenThesaurus is a Danish thesaurus built on open source software. [Belgelerindeki](http://wiki.openoffice.org/wiki/Da.openoffice.org/sprog/synonym) bizim işimize yarayacak kısımları alabiliriz. En son sürümü 2012'de çıkmış. 12000 kelime içeriyor. Lisansı GPLv2 veya LGPLv2 veya MPLv1.1
 
@@ -59,4 +78,3 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 * [mythes-sv](http://extensions.services.openoffice.org/project/SweThes): A Swedish thesaurus based on the Synlex project. güncelleme: 2010 lisans: MIT kelime: 16000
 
 * [mythes-uk](http://sourceforge.net/projects/ispell-uk/): Dictionary and affix files for the aspell, myspell, hunspell and ispell programs for Ukrainian language. güncelleme: 2012, GPLv2+ veya LGPLv2+
-
