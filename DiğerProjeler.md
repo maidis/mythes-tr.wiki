@@ -1,4 +1,4 @@
-Burada diğer diller için benzer projeler hakkında bilgi bulabilirsiniz.
+Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirsiniz.
 
 | Proje Adı        | Dil  |Açıklama      | Notlar | Son Güncellenme Tarihi | Kelime Sayısı | Lisansı |
 | ---------------- |------|:------------:| -------|------------------------|---------------|---------|
@@ -53,4 +53,10 @@ Burada diğer diller için benzer projeler hakkında bilgi bulabilirsiniz.
 * [mythes-ru](http://wiki.openoffice.org/wiki/Dictionaries): Russian thesaurus. Son güncelleme 2007, 5300 kelime lisans: LGPLv2+
 
 * [mythes-sk](http://www.sk-spell.sk.cx/thesaurus/): Slovak Open Thesaurus words is a network that connects the same or similar meaning. The project aims to create an open dictionary, the data will be freely available to others without limitation. Lisansı: BSD Güncellenme 2013, kelime: 13000
+
+* [mythes-sl](http://www.tezaver.si/): OdprtiTezaver is an open source thesaurus for Slovenian language. Son güncelleme 2013, kelime sayısı 15000 lisansı: LGPLv2+
+
+* [mythes-sv](http://extensions.services.openoffice.org/project/SweThes): A Swedish thesaurus based on the Synlex project. güncelleme: 2010 lisans: MIT kelime: 16000
+
+* [mythes-uk](http://sourceforge.net/projects/ispell-uk/): Dictionary and affix files for the aspell, myspell, hunspell and ispell programs for Ukrainian language. güncelleme: 2012, GPLv2+ veya LGPLv2+
 
