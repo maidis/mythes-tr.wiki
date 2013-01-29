@@ -2,4 +2,5 @@ Türkçe Eşanlamlı Kelimeler Sözlüğü Projesi mythes-tr'ye gösterdiğiniz 
 
 * [MyThes Kullanım Kılavuzu](https://github.com/maidis/mythes-tr/wiki/MyThesKullan%C4%B1mK%C4%B1lavuzu)
 * [Katkı Verme Kılavuzu](https://github.com/maidis/mythes-tr/wiki/Katk%C4%B1VermeK%C4%B1lavuzu)
+* [Diğer Dillerdeki Eşanlamlı Kelimeler Sözlüğü Projeleri](https://github.com/maidis/mythes-tr/wiki/Di%C4%9FerProjeler)
 * [Kitap İstek Listesi](https://github.com/maidis/mythes-tr/wiki/Kitap%C4%B0stekListesi)
