@@ -26,9 +26,10 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 | mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
 | mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
 | mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| [mythes-sl](http://www.tezaver.si/)          |  Slovence | OdprtiTezaver is an open source thesaurus for Slovenian language     |    |       2013      | 15000 | LGPLv2+  |
+| [mythes-sv](http://extensions.services.openoffice.org/project/SweThes)          |  İsveççe | A Swedish thesaurus based on the Synlex project     |    |       2010      | 16000 | MIT  |
+| [mythes-uk](http://sourceforge.net/projects/ispell-uk/)         |  Ukraynaca | Dictionary and affix files for the aspell, myspell, hunspell and ispell programs for Ukrainian language.     |     |       2012      |  | GPLv2+ LGPLv2+  |
+
 
 
 * [mythes-da](http://synonym.oooforum.dk/): OpenThesaurus is a Danish thesaurus built on open source software. [Belgelerindeki](http://wiki.openoffice.org/wiki/Da.openoffice.org/sprog/synonym) bizim işimize yarayacak kısımları alabiliriz. En son sürümü 2012'de çıkmış. 12000 kelime içeriyor. Lisansı GPLv2 veya LGPLv2 veya MPLv1.1
@@ -73,8 +74,6 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 
 * [mythes-sk](http://www.sk-spell.sk.cx/thesaurus/): Slovak Open Thesaurus words is a network that connects the same or similar meaning. The project aims to create an open dictionary, the data will be freely available to others without limitation. Lisansı: BSD Güncellenme 2013, kelime: 13000
 
-* [mythes-sl](http://www.tezaver.si/): OdprtiTezaver is an open source thesaurus for Slovenian language. Son güncelleme 2013, kelime sayısı 15000 lisansı: LGPLv2+
 
-* [mythes-sv](http://extensions.services.openoffice.org/project/SweThes): A Swedish thesaurus based on the Synlex project. güncelleme: 2010 lisans: MIT kelime: 16000
 
-* [mythes-uk](http://sourceforge.net/projects/ispell-uk/): Dictionary and affix files for the aspell, myspell, hunspell and ispell programs for Ukrainian language. güncelleme: 2012, GPLv2+ veya LGPLv2+
+
