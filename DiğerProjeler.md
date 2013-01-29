@@ -20,6 +20,16 @@ Burada diğer diller için benzer projeler hakkında bilgi bulabilirsiniz.
 
 * [mythes-en](http://www.danielnaber.de/wn2ooo/): English thesaurus. 145000 kelime içeriyor. Lisansı MIT ve Public Domain ve (GPL+ veya Artistic) Artık LibreOffice içinde geliyor sanırım.
 
-* 
+* [mythes-es](http://openthes-es.berlios.de/): Princeton University is a Spanish Language Thesaurus for Open Source. 2013. LGPLv2+ 21000 kelime
+
+* [mythes-fr](http://www.dicollecte.org/home.php?prj=fr): Dicollecte aims to improve the French spelling dictionaries for free software, such as OpenOffice.org , LibreOffice , Firefox , Thunderbird , Evolution , Pidgin , Abiword , Eclipse , etc.., as well as all software using the spell checker Hunspell Çevrimiçi bir servis de sunuyor incelenebilir. 36000 kelime içeriyor. Lisansı LGPLv2+ 2013
+
+* [mythes-ga](http://borel.slu.edu/lsg/index-en.html): Irish thesaurus. Lisansı GFDL
+
+* [mythes-hu](http://extensions.services.openoffice.org/project/hu_dicts): Hungarian Dictionary Pack for OpenOffice 3.0. Contains Hungarian spellchecking dictionary, hyphenation patterns & thesaurus, as prepared by Laszlo Nemeth et.al. for the Hungarian Native-Lang Project. Lisansı GPL 2.0/LGPL 2.1/MPL 1.1 21000 kelime Son güncelleme 2010
+
+*[mythes-it](http://linguistico.sourceforge.net/pages/thesaurus_italiano.html): Linguistico is a linguistics tools project based on Italian language. Tools are: dictionaries, thesaurus, words definitions, scripts, programs, ... For: OpenOffice.org LibreOffice ThunderBird Mozilla FireFox - MySpell MyThes Aspell HunSpell 26000 kelime son güncellenme 2008 Lisansı AGPLv3
+
+
 
  
