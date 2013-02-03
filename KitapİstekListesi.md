@@ -23,6 +23,14 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Yüzme : Fizyoloji Mekanik Metod](http://www.pandora.com.tr/urun/yuzme-fizyoloji-mekanik-metod/92432)
 * [Yalnızca Eğlenmek İçin](http://www.dr.com.tr/Kitap/Yalnizca-Eglenmek-Icin/David-Diamond/Edebiyat/Dunya-Gunluk-Ani/urunno=0000000185440)
 * [Buz ve Ateşin Şarkısı](http://www.dr.com.tr/Catalog/Products/Search?productName=Buz%20ve%20Ate%C5%9Fin%20%C5%9Eark%C4%B1s%C4%B1&categoryId=0)
+* [Türk Dil Bilgisi](http://www.dr.com.tr/Kitap/Turk-Dil-Bilgisi/Jean-Deny/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000392018)
+* [Türkçe Dilbilgisi](http://www.dr.com.tr/Kitap/Turkce-Dilbilgisi/Mehmet-Hengirmen/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000143200)
+* [Türk Dili](http://www.dr.com.tr/Kitap/Turk-Dili/Kemal-Ates/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000250369)
+* [Ana Yazım Kılavuzu](http://www.dr.com.tr/Kitap/Ana-Yazim-Kilavuzu/Omer-Asim-Aksoy/Egitim-Basvuru/Sozluk/urunno=0000000216459)
+* [Dil Yanlışları](http://www.dr.com.tr/Kitap/Dil-Yanlislari/Omer-Asim-Aksoy/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000276791)
+* [Sözlü Çeviri Yöntem ve Teknikleri](http://www.dr.com.tr/Kitap/Sozlu-Ceviri-Yontem-ve-Teknikleri/Gul-Atik/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000355213)
+* [Çocuk Yazını Çevirisine Yaklaşımlar](http://www.dr.com.tr/Kitap/Cocuk-Yazini-Cevirisine-Yaklasimlar/Asalet-Erten/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000391097)
+* [Çevirinin ABCsi](http://www.dr.com.tr/Kitap/Cevirinin-ABCsi/Sehnaz-Tahir-Gurcaglar/Edebiyat/Edebiyat-Inceleme/urunno=0000000359767)
 
 **İletişim bilgileri**
 
