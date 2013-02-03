@@ -5,13 +5,13 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 | [mythes-bg](http://sourceforge.net/projects/bgoffice/)         |  Bulgarca | The goal of this project is to provide spell check, grammar check and hyphenation for Bulgarian language for Open Source products such as OpenOffice.org, aspell, ispell etc.     |     |       2006      |  | GPLv2+ LGPLv2+ MPLv1.1  |
 | [mythes-ca](http://www.softcatala.org/wiki/Projectes/Openthesaurus-ca)        |  Katalanca | The aim of this project is to create a dictionary of synonyms, antonyms and related words that can be consulted freely with the web browser and also from other programs.     |     |       2009      | 8000 | GPL+  |
 | [mythes-cs](http://pkgs.fedoraproject.org/repo/pkgs/mythes-cs/thes_cs_CZ_v2.zip/7f9c85b104db4cc6a719b3aab8c69a10/)          |  Çekçe |   Czech Thesaurus for LibreOffice/OpenOffice.org   |  Bir proje sayfası bulunmuyor.   |            | 13000 | BSD  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| [mythes-da](http://synonym.oooforum.dk/)          |  Danimarkaca | OpenThesaurus is a Danish thesaurus built on open source software.     |  [Belgelerindeki](http://wiki.openoffice.org/wiki/Da.openoffice.org/sprog/synonym) bizim işimize yarayacak kısımları alabiliriz.   |       2012      | 12000 | GPLv2 LGPLv2 MPLv1.1  |
+| [mythes-de](http://www.openthesaurus.de/)          |  Almanca | OpenThesaurus is a free German synonym dictionary, where everyone can join.     |  Sözlüğü çevrim içi de sunuyorlar. Nasıl yaptıklarına bakılıp benzer bir servis sunulmaya çalışılabilir.   |       2013      | 75000 | LGPLv2+  |
+| [mythes-el](http://www.openthesaurus.gr/)          |  Yunanca | The openthesaurus.gr is a free database of synonyms where everyone can participate.     |     |            | 6700 | GPLv2+  |
+| [mythes-en](http://www.danielnaber.de/wn2ooo/)          |  İngilizce | English thesaurus.     |  Artık LibreOffice içinde geliyor sanırım.   |            | 145000 | MIT Public Domain (GPL+ Artistic)  |
+| [mythes-es](http://openthes-es.berlios.de/)          |  İspanyolca | Princeton University is a Spanish Language Thesaurus for Open Source.     |    |       2013      | 21000 | LGPLv2+  |
+| [mythes-fr](http://www.dicollecte.org/home.php?prj=fr)          |  Fransızca | Dicollecte aims to improve the French spelling dictionaries for free software, such as OpenOffice.org , LibreOffice , Firefox , Thunderbird , Evolution , Pidgin , Abiword , Eclipse , etc.., as well as all software using the spell checker Hunspell     |  Çevrimiçi bir servis de sunuyor, incelenebilir.   |       2013      | 36000 | LGPLv2+  |
+| [mythes-ga](http://borel.slu.edu/lsg/index-en.html)          |  İrlandaca | Irish thesaurus.     |     |             |  | GFDL  |
 | mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
 | mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
 | mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
@@ -31,20 +31,6 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 | [mythes-uk](http://sourceforge.net/projects/ispell-uk/)         |  Ukraynaca | Dictionary and affix files for the aspell, myspell, hunspell and ispell programs for Ukrainian language.     |     |       2012      |  | GPLv2+ LGPLv2+  |
 
 
-
-* [mythes-da](http://synonym.oooforum.dk/): OpenThesaurus is a Danish thesaurus built on open source software. [Belgelerindeki](http://wiki.openoffice.org/wiki/Da.openoffice.org/sprog/synonym) bizim işimize yarayacak kısımları alabiliriz. En son sürümü 2012'de çıkmış. 12000 kelime içeriyor. Lisansı GPLv2 veya LGPLv2 veya MPLv1.1
-
-* [mythes-de](http://www.openthesaurus.de/): OpenThesaurus is a free German synonym dictionary, where everyone can join. En son 2013'de güncellenmiş. 75000 kelime içeriyor. Lisansı LGPLv2+ Sözlüğü çevrim içi de sunuyorlar. Nasıl yaptıklarına bakılıp benzer bir servis sunulmaya çalışılabilir.
-
-* [mythes-el](http://www.openthesaurus.gr/): The openthesaurus.gr is a free database of synonyms where everyone can participate. 6700 kelime içeriyor. Lisansı GPLv2+
-
-* [mythes-en](http://www.danielnaber.de/wn2ooo/): English thesaurus. 145000 kelime içeriyor. Lisansı MIT ve Public Domain ve (GPL+ veya Artistic) Artık LibreOffice içinde geliyor sanırım.
-
-* [mythes-es](http://openthes-es.berlios.de/): Princeton University is a Spanish Language Thesaurus for Open Source. 2013. LGPLv2+ 21000 kelime
-
-* [mythes-fr](http://www.dicollecte.org/home.php?prj=fr): Dicollecte aims to improve the French spelling dictionaries for free software, such as OpenOffice.org , LibreOffice , Firefox , Thunderbird , Evolution , Pidgin , Abiword , Eclipse , etc.., as well as all software using the spell checker Hunspell Çevrimiçi bir servis de sunuyor incelenebilir. 36000 kelime içeriyor. Lisansı LGPLv2+ 2013
-
-* [mythes-ga](http://borel.slu.edu/lsg/index-en.html): Irish thesaurus. Lisansı GFDL
 
 * [mythes-hu](http://extensions.services.openoffice.org/project/hu_dicts): Hungarian Dictionary Pack for OpenOffice 3.0. Contains Hungarian spellchecking dictionary, hyphenation patterns & thesaurus, as prepared by Laszlo Nemeth et.al. for the Hungarian Native-Lang Project. Lisansı GPL 2.0/LGPL 2.1/MPL 1.1 21000 kelime Son güncelleme 2010
 
@@ -73,7 +59,6 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 * [mythes-ru](http://wiki.openoffice.org/wiki/Dictionaries): Russian thesaurus. Son güncelleme 2007, 5300 kelime lisans: LGPLv2+
 
 * [mythes-sk](http://www.sk-spell.sk.cx/thesaurus/): Slovak Open Thesaurus words is a network that connects the same or similar meaning. The project aims to create an open dictionary, the data will be freely available to others without limitation. Lisansı: BSD Güncellenme 2013, kelime: 13000
-
 
 
 
