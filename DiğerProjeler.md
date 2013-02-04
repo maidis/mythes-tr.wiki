@@ -12,9 +12,9 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 | [mythes-es](http://openthes-es.berlios.de/)          |  İspanyolca | Princeton University is a Spanish Language Thesaurus for Open Source.     |    |       2013      | 21000 | LGPLv2+  |
 | [mythes-fr](http://www.dicollecte.org/home.php?prj=fr)          |  Fransızca | Dicollecte aims to improve the French spelling dictionaries for free software, such as OpenOffice.org , LibreOffice , Firefox , Thunderbird , Evolution , Pidgin , Abiword , Eclipse , etc.., as well as all software using the spell checker Hunspell     |  Çevrimiçi bir servis de sunuyor, incelenebilir.   |       2013      | 36000 | LGPLv2+  |
 | [mythes-ga](http://borel.slu.edu/lsg/index-en.html)          |  İrlandaca | Irish thesaurus.     |     |             |  | GFDL  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| [mythes-hu](http://extensions.services.openoffice.org/project/hu_dicts)          |  Macarca | Hungarian Dictionary Pack for OpenOffice 3.0. Contains Hungarian spellchecking dictionary, hyphenation patterns & thesaurus, as prepared by Laszlo Nemeth et.al. for the Hungarian Native-Lang Project.     |     |       2010      | 21000 | GPLv2 LGPLv2 MPLv1.1  |
+| [mythes-it](http://linguistico.sourceforge.net/pages/thesaurus_italiano.html)         |  İtalyanca | Linguistico is a linguistics tools project based on Italian language. Tools are: dictionaries, thesaurus, words definitions, scripts, programs, ... For: OpenOffice.org LibreOffice ThunderBird Mozilla FireFox - MySpell MyThes Aspell HunSpell     |     |       2008      | 26000 | AGPLv3  |
+| [mythes-lb](https://spellchecker.lu/)          |  Luksemburgca | Luxembourgish thesaurus.     |  Mobil uygulamalar da var, kaynak kodlarına bakılıp yararlanılabilir.   |       2010      | 9000 | EUPLv1.1  |
 | mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
 | mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
 | mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
@@ -32,11 +32,6 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 
 
 
-* [mythes-hu](http://extensions.services.openoffice.org/project/hu_dicts): Hungarian Dictionary Pack for OpenOffice 3.0. Contains Hungarian spellchecking dictionary, hyphenation patterns & thesaurus, as prepared by Laszlo Nemeth et.al. for the Hungarian Native-Lang Project. Lisansı GPL 2.0/LGPL 2.1/MPL 1.1 21000 kelime Son güncelleme 2010
-
-* [mythes-it](http://linguistico.sourceforge.net/pages/thesaurus_italiano.html): Linguistico is a linguistics tools project based on Italian language. Tools are: dictionaries, thesaurus, words definitions, scripts, programs, ... For: OpenOffice.org LibreOffice ThunderBird Mozilla FireFox - MySpell MyThes Aspell HunSpell 26000 kelime son güncellenme 2008 Lisansı AGPLv3
-
-* [mythes-lb](https://spellchecker.lu/): Luxembourgish thesaurus. 9000 kelime son güncelleme 2010 lisansı EUPL 1.1 Mobil uygulamalar da var, kaynak kodlarına bakılıp yararlanılabilir.
 
 * [mythes-lv](http://dict.dv.lv/): linguistic resources of open source OpenOffice.org, Firefox, Thunderbird, Mac OS X, etc. Son güncelleme 2011 Lisansı LGPLv2+
 
@@ -59,6 +54,5 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 * [mythes-ru](http://wiki.openoffice.org/wiki/Dictionaries): Russian thesaurus. Son güncelleme 2007, 5300 kelime lisans: LGPLv2+
 
 * [mythes-sk](http://www.sk-spell.sk.cx/thesaurus/): Slovak Open Thesaurus words is a network that connects the same or similar meaning. The project aims to create an open dictionary, the data will be freely available to others without limitation. Lisansı: BSD Güncellenme 2013, kelime: 13000
-
 
 
