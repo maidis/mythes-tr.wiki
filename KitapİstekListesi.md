@@ -31,6 +31,7 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Sözlü Çeviri Yöntem ve Teknikleri](http://www.dr.com.tr/Kitap/Sozlu-Ceviri-Yontem-ve-Teknikleri/Gul-Atik/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000355213)
 * [Çocuk Yazını Çevirisine Yaklaşımlar](http://www.dr.com.tr/Kitap/Cocuk-Yazini-Cevirisine-Yaklasimlar/Asalet-Erten/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000391097)
 * [Çevirinin ABCsi](http://www.dr.com.tr/Kitap/Cevirinin-ABCsi/Sehnaz-Tahir-Gurcaglar/Edebiyat/Edebiyat-Inceleme/urunno=0000000359767)
+* [Zombi Savaşı](http://www.dr.com.tr/Kitap/Zombi-Savasi/Max-Brooks/Edebiyat/Roman/Fantastik/urunno=0000000340750)
 
 **İletişim bilgileri**
 
