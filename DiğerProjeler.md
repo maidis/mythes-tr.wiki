@@ -15,11 +15,11 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 | [mythes-hu](http://extensions.services.openoffice.org/project/hu_dicts)          |  Macarca | Hungarian Dictionary Pack for OpenOffice 3.0. Contains Hungarian spellchecking dictionary, hyphenation patterns & thesaurus, as prepared by Laszlo Nemeth et.al. for the Hungarian Native-Lang Project.     |     |       2010      | 21000 | GPLv2 LGPLv2 MPLv1.1  |
 | [mythes-it](http://linguistico.sourceforge.net/pages/thesaurus_italiano.html)         |  İtalyanca | Linguistico is a linguistics tools project based on Italian language. Tools are: dictionaries, thesaurus, words definitions, scripts, programs, ... For: OpenOffice.org LibreOffice ThunderBird Mozilla FireFox - MySpell MyThes Aspell HunSpell     |     |       2008      | 26000 | AGPLv3  |
 | [mythes-lb](https://spellchecker.lu/)          |  Luksemburgca | Luxembourgish thesaurus.     |  Mobil uygulamalar da var, kaynak kodlarına bakılıp yararlanılabilir.   |       2010      | 9000 | EUPLv1.1  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+| [mythes-lv](http://dict.dv.lv/)         |  Letonca | linguistic resources of open source OpenOffice.org, Firefox, Thunderbird, Mac OS X, etc.     |    |       2011      |  | LGPLv2+  |
+| [mythes-mi](http://papakupu.maori.nz/)          |  Maorice | The purpose of Te Papakupu Māori software project is to bring as much knowledge about te reo Māori to as many technology projects possible and ultimately back to Māori.     |    |       2008      |  | Public Domain  |
+| [mythes-nb](http://spell-norwegian.alioth.debian.org/)          |  Norveççe (Bokmål) | project for providing freely available dictionaries, spell- and grammar checking systems for Norwegian bokmål and nynorsk. This project is a continuation of the good work done previously by Rune Kleveland, and is the source of all the freely available spell checking systems for these languages. Currently, support for ispell, aspell and myspell is included.     |     |       2012      | 13000 | GPLv2+  |
+| mythes-ne          |  Nepalce | Nepali Thesaurus for LibreOffice/OpenOffice.org     |    |             |  | LGPLv2  |
+| [mythes-nl](http://data.opentaal.org/opentaalbank/thesaurus/)          |  Hollandaca | OpenThesaurus is open source synoniemen software.     |    |       2013      | 131000 | BSD CC-BY  |
 | mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
 | mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
 | mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
@@ -30,18 +30,6 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 | [mythes-sv](http://extensions.services.openoffice.org/project/SweThes)          |  İsveççe | A Swedish thesaurus based on the Synlex project     |    |       2010      | 16000 | MIT  |
 | [mythes-uk](http://sourceforge.net/projects/ispell-uk/)         |  Ukraynaca | Dictionary and affix files for the aspell, myspell, hunspell and ispell programs for Ukrainian language.     |     |       2012      |  | GPLv2+ LGPLv2+  |
 
-
-
-
-* [mythes-lv](http://dict.dv.lv/): linguistic resources of open source OpenOffice.org, Firefox, Thunderbird, Mac OS X, etc. Son güncelleme 2011 Lisansı LGPLv2+
-
-* [mythes-mi](http://papakupu.maori.nz/): The purpose of Te Papakupu Māori software project is to bring as much knowledge about te reo Māori to as many technology projects possible and ultimately back to Māori. Lisansı Public Domain Son güncelleme 2008
-
-* [mythes-nb](http://spell-norwegian.alioth.debian.org/): project for providing freely available dictionaries, spell- and grammar checking systems for Norwegian bokmål and nynorsk. This project is a continuation of the good work done previously by Rune Kleveland, and is the source of all the freely available spell checking systems for these languages. Currently, support for ispell, aspell and myspell is included. Güncellenme 2012 Lisansı GPLv2+ Kelime: 13000
-
-* [mythes-ne](): Nepali Thesaurus for LibreOffice/OpenOffice.org lisansı: LGPLv2
-
-* [mythes-nl](http://data.opentaal.org/opentaalbank/thesaurus/): OpenThesaurus is open source synoniemen software. Güncellenme 2013 lisansı: BSD veya CC-BY kelime: 131000
 
 * [mythes-nn](http://spell-norwegian.alioth.debian.org/): project for providing freely available dictionaries, spell- and grammar checking systems for Norwegian bokmål and nynorsk. This project is a continuation of the good work done previously by Rune Kleveland, and is the source of all the freely available spell checking systems for these languages. Currently, support for ispell, aspell and myspell is included. Güncellenme 2012 Lisansı GPLv2+ Kelime: 35
 
@@ -54,5 +42,3 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 * [mythes-ru](http://wiki.openoffice.org/wiki/Dictionaries): Russian thesaurus. Son güncelleme 2007, 5300 kelime lisans: LGPLv2+
 
 * [mythes-sk](http://www.sk-spell.sk.cx/thesaurus/): Slovak Open Thesaurus words is a network that connects the same or similar meaning. The project aims to create an open dictionary, the data will be freely available to others without limitation. Lisansı: BSD Güncellenme 2013, kelime: 13000
-
-
