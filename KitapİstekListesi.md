@@ -32,6 +32,7 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Çocuk Yazını Çevirisine Yaklaşımlar](http://www.dr.com.tr/Kitap/Cocuk-Yazini-Cevirisine-Yaklasimlar/Asalet-Erten/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000391097)
 * [Çevirinin ABCsi](http://www.dr.com.tr/Kitap/Cevirinin-ABCsi/Sehnaz-Tahir-Gurcaglar/Edebiyat/Edebiyat-Inceleme/urunno=0000000359767)
 * [Zombi Savaşı](http://www.dr.com.tr/Kitap/Zombi-Savasi/Max-Brooks/Edebiyat/Roman/Fantastik/urunno=0000000340750)
+* [Tek Adam Cilt 1](http://www.dr.com.tr/Kitap/Tek-Adam-Cilt-1/Sevket-Sureyya-Aydemir/Arastirma-Tarih/Tarih/Ataturk/urunno=0000000054874), Tek Adam Cilt 2, Tek Adam Cilt 3
 
 **İletişim bilgileri**
 

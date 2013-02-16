@@ -42,3 +42,4 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 * [mythes-ru](http://wiki.openoffice.org/wiki/Dictionaries): Russian thesaurus. Son güncelleme 2007, 5300 kelime lisans: LGPLv2+
 
 * [mythes-sk](http://www.sk-spell.sk.cx/thesaurus/): Slovak Open Thesaurus words is a network that connects the same or similar meaning. The project aims to create an open dictionary, the data will be freely available to others without limitation. Lisansı: BSD Güncellenme 2013, kelime: 13000
+
