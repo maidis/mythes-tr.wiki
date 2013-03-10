@@ -1,7 +1,7 @@
 Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 
 # maidis
-* [Türkçe'de Yakın ve Karşıt Anlamlılar Sözlüğü](http://www.kabalci.com.tr/imge-kitabevi-yayinlari/ozcan-yalim/turkce-de-yakin-ve-karsit-anlamlilar-sozlugu-9799755332283.htm)
+* ~~[Türkçe'de Yakın ve Karşıt Anlamlılar Sözlüğü](http://www.idefix.com/kitap/turkcede-yakin-ve-karsit-anlamlilar-sozlugu-ozcan-yalim/tanim.asp?sid=O3CM2LMYDT1EYTLTXRZ8)~~
 * [Eşanlamlı Sözcükler ve Karşıt Anlamları Sözlüğü](http://www.nadirkitap.com/esanlamli-sozcukler-ve-karsit-anlamlari-sozlugu-yildiz-moran-kitap1937086.html)
 * [Eş Anlamlı ve Karşıt Anlamlı Kelimeler Sözlüğü](http://www.kabalci.com.tr/altin-kitaplar/emine-kandemir-yavuz-kandemir/es-anlamli-ve-karsit-anlamli-kelimeler-sozlugu-9789754051124.htm)
 * [Damla Eş ve Zıt Anlamlı Kelimeler Sözlüğü](http://www.kabalci.com.tr/damla-yayinevi/nizamettin-aksu/damla-es-ve-zit-anlamli-kelimeler-sozlugu-9789753810913.htm)
@@ -27,12 +27,11 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Türkçe Dilbilgisi](http://www.dr.com.tr/Kitap/Turkce-Dilbilgisi/Mehmet-Hengirmen/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000143200)
 * [Türk Dili](http://www.dr.com.tr/Kitap/Turk-Dili/Kemal-Ates/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000250369)
 * [Ana Yazım Kılavuzu](http://www.dr.com.tr/Kitap/Ana-Yazim-Kilavuzu/Omer-Asim-Aksoy/Egitim-Basvuru/Sozluk/urunno=0000000216459)
-* [Dil Yanlışları](http://www.dr.com.tr/Kitap/Dil-Yanlislari/Omer-Asim-Aksoy/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000276791)
+* ~~[Dil Yanlışları](http://www.dr.com.tr/Kitap/Dil-Yanlislari/Omer-Asim-Aksoy/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000276791)~~
 * [Sözlü Çeviri Yöntem ve Teknikleri](http://www.dr.com.tr/Kitap/Sozlu-Ceviri-Yontem-ve-Teknikleri/Gul-Atik/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000355213)
 * [Çocuk Yazını Çevirisine Yaklaşımlar](http://www.dr.com.tr/Kitap/Cocuk-Yazini-Cevirisine-Yaklasimlar/Asalet-Erten/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000391097)
 * [Çevirinin ABCsi](http://www.dr.com.tr/Kitap/Cevirinin-ABCsi/Sehnaz-Tahir-Gurcaglar/Edebiyat/Edebiyat-Inceleme/urunno=0000000359767)
 * [Zombi Savaşı](http://www.dr.com.tr/Kitap/Zombi-Savasi/Max-Brooks/Edebiyat/Roman/Fantastik/urunno=0000000340750)
-* [Tek Adam Cilt 1](http://www.dr.com.tr/Kitap/Tek-Adam-Cilt-1/Sevket-Sureyya-Aydemir/Arastirma-Tarih/Tarih/Ataturk/urunno=0000000054874), Tek Adam Cilt 2, Tek Adam Cilt 3
 
 **İletişim bilgileri**
 
@@ -42,6 +41,7 @@ Kitap almakla ve daha sonra da bana kargolamakla uğraşmak istemiyorsanız da h
 
 # buraya-sizin-isminiz
 * [buraya-istediğiniz-kitap](http://www.example.com)
+* ~~[bu-şekilde-hediye-edilen-kitapları-belirtin](http://www.example.com)~~
 
 **İletişim bilgileri**
 
