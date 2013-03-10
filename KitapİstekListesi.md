@@ -12,7 +12,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [C++ Programlama Dili](http://www.dr.com.tr/Kitap/C-Programlama-Dili/Mustafa-Dikici/Egitim-Basvuru/Bilgisayar/urunno=0000000379638)
 * [Haber Çeviri Teknikleri (İngilizce-Türkçe)](http://www.dr.com.tr/Kitap/Haber-Ceviri-Teknikleri-Ingilizce-Turkce-/Aynur-Ozgur-Tattersall/Foreign-Languages/Language/Grammar-and-Vocabulary/urunno=0000000393339)
 * [İngilizce Çeviri Kılavuzu](http://www.dr.com.tr/Kitap/Ingilizce-Ceviri-Kilavuzu-key/Ismail-Boztas/Foreign-Languages/Language/Phrase-Book-and-Language/urunno=0000000168852)
-* [Yüzüklerin Efendisi - Tek Cilt Özel Basım](http://www.dr.com.tr/Kitap/Yuzuklerin-Efendisi-Tek-Cilt-Ozel-Basim/JRR-Tolkien/Edebiyat/Roman/Fantastik/urunno=0000000113094)
 * [Değerli Dostum Dexter](http://www.dr.com.tr/Kitap/Degerli-Dostum-Dexter/Jeff-Lindsay/Edebiyat/Roman/Korku-Gerilim/urunno=0000000297795)
 * [Dexter Karanlıkta](http://www.dr.com.tr/Kitap/Dexter-Karanlikta/Jeff-Lindsay/Edebiyat/Roman/Korku-Gerilim/urunno=0000000352874)
 * [Akıllı Tasarım Dexter](http://www.dr.com.tr/Kitap/Akilli-Tasarim-DEXTER/Jeff-Lindsay/Edebiyat/Roman/Korku-Gerilim/urunno=0000000421513)
