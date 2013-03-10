@@ -3,7 +3,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 # maidis
 * ~~[Türkçe'de Yakın ve Karşıt Anlamlılar Sözlüğü](http://www.idefix.com/kitap/turkcede-yakin-ve-karsit-anlamlilar-sozlugu-ozcan-yalim/tanim.asp?sid=O3CM2LMYDT1EYTLTXRZ8)~~
 * [Eşanlamlı Sözcükler ve Karşıt Anlamları Sözlüğü](http://www.nadirkitap.com/esanlamli-sozcukler-ve-karsit-anlamlari-sozlugu-yildiz-moran-kitap1937086.html)
-* [Türkçede Anlamdaş ve Karşıt Kelimeler Sözlüğü](http://www.dr.com.tr/Kitap/Turkcede-Anlamdas-ve-Karsit-Kelimeler-Sozlugu/ProfDrPars-Tuglaci/Egitim-Basvuru/Sozluk/urunno=0000000054272)
 * [Thesaurus-İngilizce Eş Anlamlı Kelimeler Sözlüğü](http://www.kabalci.com.tr/inkil-p-kitabevi/ertan-ardananci/thesaurus-ingilizce-es-anlamli-kelimeler-sozlugu-9789751023063.htm)
 * [Python](http://www.dr.com.tr/Kitap/Python/Firat-Ozgul/Egitim-Basvuru/Bilgisayar/urunno=0000000324396)
 * [Gömülü Linux Sistemleri](http://www.dr.com.tr/Kitap/Gomulu-Linux-Sistemleri/Nazim-Koc/Egitim-Basvuru/Bilgisayar/urunno=0000000374677)
