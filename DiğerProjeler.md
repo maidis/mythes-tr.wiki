@@ -20,26 +20,12 @@ Burada diğer dillerdeki benzer projeler hakkında çeşitli bilgiler bulabilirs
 | [mythes-nb](http://spell-norwegian.alioth.debian.org/)          |  Norveççe (Bokmål) | project for providing freely available dictionaries, spell- and grammar checking systems for Norwegian bokmål and nynorsk. This project is a continuation of the good work done previously by Rune Kleveland, and is the source of all the freely available spell checking systems for these languages. Currently, support for ispell, aspell and myspell is included.     |     |       2012      | 13000 | GPLv2+  |
 | mythes-ne          |  Nepalce | Nepali Thesaurus for LibreOffice/OpenOffice.org     |    |             |  | LGPLv2  |
 | [mythes-nl](http://data.opentaal.org/opentaalbank/thesaurus/)          |  Hollandaca | OpenThesaurus is open source synoniemen software.     |    |       2013      | 131000 | BSD CC-BY  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
-| mythes-          |  dil | aciklama     |  not   |       guncellenme      | kelime-sayisi | lisans  |
+|[mythes-nn](http://spell-norwegian.alioth.debian.org/)          |  Norveççe (Nynorsk) | project for providing freely available dictionaries, spell- and grammar checking systems for Norwegian bokmål and nynorsk. This project is a continuation of the good work done previously by Rune Kleveland, and is the source of all the freely available spell checking systems for these languages. Currently, support for ispell, aspell and myspell is included.     |    |       2012      | 35 | GPLv2+  |
+| [mythes-pl](http://synonimy.ux.pl/)          |  Polonyaca | a freely available dictionary of synonyms thesaurus Polish. Anyone willing can participate in this project.     |    |       2012      | 33000 | LGPLv2+  |
+| [mythes-pt](http://openthesaurus.caixamagica.pt/)         |  Portekizce | OpenThesaurusPT is an Open Source project for the construction of a Thesaurus for the Portuguese language.     |    |       2013      | 12000 | GPLv2+  |
+| [mythes-ro](http://rospell.sourceforge.net/)          |  Romence | rospell is a UTF-8 text editor for programmers and general use. It features syntax highlighting, a code beautifier for C and C++, and support for ctags, grep, diff, and merge. It also includes a speller for English and Romanian.     |    |       2011      | 45000 | GPLv2+  |
+| [mythes-ru](http://wiki.openoffice.org/wiki/Dictionaries)          |  Rusça | Russian thesaurus.     |    |       2007      | 5300 | LGPLv2+  |
+| [mythes-sk](http://www.sk-spell.sk.cx/thesaurus/)          |  Slovakça | Slovak Open Thesaurus words is a network that connects the same or similar meaning. The project aims to create an open dictionary, the data will be freely available to others without limitation.     |     |       2013      | 13000 | BSD  |
 | [mythes-sl](http://www.tezaver.si/)          |  Slovence | OdprtiTezaver is an open source thesaurus for Slovenian language     |    |       2013      | 15000 | LGPLv2+  |
 | [mythes-sv](http://extensions.services.openoffice.org/project/SweThes)          |  İsveççe | A Swedish thesaurus based on the Synlex project     |    |       2010      | 16000 | MIT  |
 | [mythes-uk](http://sourceforge.net/projects/ispell-uk/)         |  Ukraynaca | Dictionary and affix files for the aspell, myspell, hunspell and ispell programs for Ukrainian language.     |     |       2012      |  | GPLv2+ LGPLv2+  |
-
-
-* [mythes-nn](http://spell-norwegian.alioth.debian.org/): project for providing freely available dictionaries, spell- and grammar checking systems for Norwegian bokmål and nynorsk. This project is a continuation of the good work done previously by Rune Kleveland, and is the source of all the freely available spell checking systems for these languages. Currently, support for ispell, aspell and myspell is included. Güncellenme 2012 Lisansı GPLv2+ Kelime: 35
-
-* [mythes-pl](http://synonimy.ux.pl/): a freely available dictionary of synonyms thesaurus Polish. Anyone willing can participate in this project. Lisansı: LGPLv2+ Güncellenme 2012 Kelime 33000
-
-* [mythes-pt](http://openthesaurus.caixamagica.pt/): OpenThesaurusPT is an Open Source project for the construction of a Thesaurus for the Portuguese language. 12000 kelime. Lisans GPLv2+  Güncellenme 2013
-
-* [mythes-ro](http://rospell.sourceforge.net/): rospell is a UTF-8 text editor for programmers and general use. It features syntax highlighting, a code beautifier for C and C++, and support for ctags, grep, diff, and merge. It also includes a speller for English and Romanian. 45000 kelime. Lisansı: GPLv2+ Güncellenme 2011
-
-* [mythes-ru](http://wiki.openoffice.org/wiki/Dictionaries): Russian thesaurus. Son güncelleme 2007, 5300 kelime lisans: LGPLv2+
-
-* [mythes-sk](http://www.sk-spell.sk.cx/thesaurus/): Slovak Open Thesaurus words is a network that connects the same or similar meaning. The project aims to create an open dictionary, the data will be freely available to others without limitation. Lisansı: BSD Güncellenme 2013, kelime: 13000
-
