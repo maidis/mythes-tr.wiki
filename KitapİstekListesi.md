@@ -27,6 +27,13 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Çocuk Yazını Çevirisine Yaklaşımlar](http://www.dr.com.tr/Kitap/Cocuk-Yazini-Cevirisine-Yaklasimlar/Asalet-Erten/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000391097)
 * [Çevirinin ABCsi](http://www.dr.com.tr/Kitap/Cevirinin-ABCsi/Sehnaz-Tahir-Gurcaglar/Edebiyat/Edebiyat-Inceleme/urunno=0000000359767)
 * [Zombi Savaşı](http://www.dr.com.tr/Kitap/Zombi-Savasi/Max-Brooks/Edebiyat/Roman/Fantastik/urunno=0000000340750)
+* [Türkçe Sorunları Kılavuzu](http://www.idefix.com/kitap/turkce-sorunlari-kilavuzu-necmiye-alpay/tanim.asp?sid=ANMC5VIPTS1S4HYJUWLP)
+* [Türkçe 'Off'](http://www.idefix.com/kitap/turkceoff-feyza-hepcilingirler/tanim.asp?sid=UPM7HIOW0O0OPQMSFVU0)
+* [Dedim: Ah](http://www.dr.com.tr/kitap/dedim-ah/feyza-hepcilingirler/egitim-basvuru/dilbilimi-etimoloji/urunno=0000000203946)
+* [Türkçeyi Türkçe Konuşmak](http://www.dr.com.tr/kitap/turkceyi-turkce-konusmak/akin-onen/egitim-basvuru/dilbilimi-etimoloji/urunno=0000000158401)
+* [Doğru Türkçe](http://www.idefix.com/kitap/dogru-turkce-siar-yalcin/tanim.asp?sid=KO7RF23LED1KVYW1Q24C)
+* [Türkçe Bilen Aranıyor](http://www.idefix.com/kitap/turkce-bilen-araniyor-ciltli-nejat-muallimoglu/tanim.asp?sid=GOOWPJPYHT3LG6XCGK1M)
+* [Sözün Doğrusu](http://www.idefix.com/kitap/sozun-dogrusu-2-kitap-takim-yavuz-bulent-bakiler/tanim.asp?sid=H6NGKEJD7D2DY9G2RQV6)
 
 **İletişim bilgileri**
 
