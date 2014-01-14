@@ -35,6 +35,7 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Türkçe Bilen Aranıyor](http://www.idefix.com/kitap/turkce-bilen-araniyor-ciltli-nejat-muallimoglu/tanim.asp?sid=GOOWPJPYHT3LG6XCGK1M)
 * [Sözün Doğrusu](http://www.idefix.com/kitap/sozun-dogrusu-2-kitap-takim-yavuz-bulent-bakiler/tanim.asp?sid=H6NGKEJD7D2DY9G2RQV6)
 * [Trajik Başarı / Türk Dil Reformu](http://www.kitapyurdu.com/kitap/default.asp?id=117146)
+* [Uygulama Zenginleri](http://www.dr.com.tr/Kitap/Uygulama-Zenginleri/Chris-Stevens/Egitim-Basvuru/Bilgisayar/urunno=0000000571331)
 
 **İletişim bilgileri**
 
