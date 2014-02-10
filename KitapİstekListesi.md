@@ -35,6 +35,13 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Sözün Doğrusu](http://www.idefix.com/kitap/sozun-dogrusu-2-kitap-takim-yavuz-bulent-bakiler/tanim.asp?sid=H6NGKEJD7D2DY9G2RQV6)
 * [Trajik Başarı / Türk Dil Reformu](http://www.kitapyurdu.com/kitap/default.asp?id=117146)
 * [Uygulama Zenginleri](http://www.dr.com.tr/Kitap/Uygulama-Zenginleri/Chris-Stevens/Egitim-Basvuru/Bilgisayar/urunno=0000000571331)
+* [3D Oyun-Programlamaya Giriş](http://www.dr.com.tr/Kitap/3D-Oyun-Programlamaya-Giris-Cd-ilaveli/Tom-Miller/Egitim-Basvuru/Bilgisayar/urunno=0000000185731)
+* [XNA ile Oyun Programlama](http://www.dr.com.tr/Kitap/XNA-ile-Oyun-Programlama/Ahmet-Vural/Egitim-Basvuru/Bilgisayar/urunno=0000000353870)
+* [Temel Özellikleriyle Çizgi Canlandırma](http://www.dr.com.tr/Kitap/Temel-Ozellikleriyle-Cizgi-Canlandirma/Mehmet-Naci-Dedeal/Egitim-Basvuru/Bilgisayar/urunno=0000000071162)
+* [Dijital Oyunlar](http://www.dr.com.tr/Kitap/Dijital-Oyunlar/Gulin-Terek-Unal/Egitim-Basvuru/Bilgisayar/urunno=0000000371690)
+* [Böbrek Fizyopatolojisi](http://www.dr.com.tr/Kitap/Bobrek-Fizyopatolojisi//Egitim-Basvuru/Ders-Kitaplari/urunno=0000000516982)
+* [Vander'in Böbrek Fizyolojisi](http://www.dr.com.tr/Kitap/Vanderin-Bobrek-Fizyolojisi//Egitim-Basvuru/Ders-Kitaplari/urunno=0000000514154)
+* [C Programlama Dili](http://www.kitapyurdu.com/kitap/default.asp?id=630879)
 
 **İletişim bilgileri**
 
