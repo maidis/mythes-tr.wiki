@@ -2,6 +2,8 @@ Burada mythes-tr'in tanıtımında kullanabileceğimiz görsellerin hazırlanmas
 
 ![thes1](http://i.imgur.com/IQQ9KQO.jpg)
 
+* Eşanlamlaurus
+
 ![thes2](http://i.imgur.com/mwta69x.jpg)
 
 ![thes3](http://i.imgur.com/DRSj1Ti.jpg)
