@@ -43,6 +43,28 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Böbrek Fizyopatolojisi](http://www.dr.com.tr/Kitap/Bobrek-Fizyopatolojisi//Egitim-Basvuru/Ders-Kitaplari/urunno=0000000516982)
 * [Vander'in Böbrek Fizyolojisi](http://www.dr.com.tr/Kitap/Vanderin-Bobrek-Fizyolojisi//Egitim-Basvuru/Ders-Kitaplari/urunno=0000000514154)
 * [C Programlama Dili](http://www.kitapyurdu.com/kitap/default.asp?id=630879)
+* [Arduino](http://www.dr.com.tr/Kitap/Arduino/Coskun-Tasdemir/Egitim-Basvuru/Bilgisayar/urunno=0000000387938)
+* [Artvin Yer Adları Sözlüğü](http://www.dr.com.tr/Kitap/Artvin-Yer-Adlari-Sozlugu/Taner-Artvinli/Egitim-Basvuru/Sozluk/urunno=0000000451210)
+* [Bir Şeyler Olacak Yarın - Tüm Şiirler (e-kitap)](http://www.dr.com.tr/Kitap/Bir-Seyler-Olacak-Yarin-Tum-Siirler/Bulent-Ecevit/Edebiyat/Siir/Turk-Siiri/urunno=0000000394927)
+* [Bütün Şiirleri - Enver Gökçe (e-kitap)](http://www.dr.com.tr/Kitap/Butun-Siirleri-Enver-Gokce/Enver-Gokce/Edebiyat/Siir/Turk-Siiri/urunno=0000000433966)
+* [Catullus - Bütün Şiirleri (e-kitap)](http://www.dr.com.tr/Kitap/Catullus-Butun-Siirleri/Catullus/Edebiyat/Siir/Dunya-Siiri/urunno=0000000359188)
+* [Çocuğu Anlat Bana - Bütün Şiirleri (e-kitap)](http://www.dr.com.tr/Kitap/Cocugu-Anlat-Bana-Butun-Siirleri/Samih-Rifat/Edebiyat/Siir/Turk-Siiri/urunno=0000000322571)
+* [Dilaver Cebeci Bütün Şiirleri (e-kitap)](http://www.dr.com.tr/Kitap/Dilaver-Cebeci-Butun-Siirleri/Dilaver-Cebeci/Edebiyat/Siir/Turk-Siiri/urunno=0000000348218)
+* [Otuz Beş Yaş - Bütün Şiirleri (e-kitap)](http://www.dr.com.tr/Kitap/Otuz-Bes-Yas-Butun-Siirleri/Cahit-Sitki-Taranci/Edebiyat/Siir/Turk-Siiri/urunno=0000000591251)
+* [Bir Acıya Kiracı (e-kitap)](http://www.dr.com.tr/Kitap/Bir-Aciya-Kiraci/Metin-Altiok/Edebiyat/Siir/Turk-Siiri/urunno=0000000424543)
+* [Kedileri Severken Ağlayınız (e-kitap)](http://www.dr.com.tr/Kitap/Kedileri-Severken-Aglayiniz/Ismail-Uyaroglu/Edebiyat/Siir/Turk-Siiri/urunno=0000000449197)
+* [Oktay Rıfat Bütün Şiirleri 1 (e-kitap)](http://www.dr.com.tr/Kitap/Oktay-Rifat-Butun-Siirleri-1/Oktay-Rifat/Edebiyat/Siir/Turk-Siiri/urunno=0000000354093)
+* [YDS Hazırlık](http://www.dr.com.tr/Kitap/YDS-Hazirlik/Guray-Karaduman/Egitim-Basvuru/Egitim/urunno=0000000453695)
+* [Pratik C++ Programlama](http://www.idefix.com/kitap/pratik-c-programlama-steve-oualline/tanim.asp?sid=GPMZV8NWKC5CE9YU6CJJ)
+* [Türkiye Türkçesi- Türkçe Öğretiminde Yeni Bir Yöntem](http://www.dr.com.tr/kitap/turkiye-turkcesi-turkce-ogretiminde-yeni-bir-yontem/fuat-bozkurt/egitim-basvuru/dilbilimi-etimoloji/urunno=0000000166743)
+* [Sony'deki Devrimciler](http://www.pttkitap.com/kitap/sony-deki-devrimciler-p774927.html)
+* [Sinyaller ve Sistemler](http://www.pttkitap.com/kitap/sinyaller-ve-sistemler-2-p749476.html)
+* [Opengl ve Glut İle Oyun Programcılığına Giriş](http://www.kitapyurdu.com/kitap/default.asp?id=100668)
+* [Kod Kitabı](http://www.kitapyurdu.com/kitap/default.asp?id=84724)
+* [Her Yönüyle HTML5](http://www.dr.com.tr/Kitap/Her-Yonuyle-HTML5/Ibrahim-Celikbilek/Egitim-Basvuru/Bilgisayar/urunno=0000000367382)
+* [İşletim Sistemleri ve Sistem Programlama](http://www.pttkitap.com/kitap/isletim-sistemleri-ve-sistem-programlama-p772622.html)
+* [Veri Yapıları ve Algoritmalar](http://www.dr.com.tr/Kitap/Veri-Yapilari-ve-Algoritmalar//Egitim-Basvuru/Bilgisayar/urunno=0000000163587)
+
 
 **İletişim bilgileri**
 
