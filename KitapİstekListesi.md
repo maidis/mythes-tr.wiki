@@ -59,6 +59,7 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Türkiye Türkçesi- Türkçe Öğretiminde Yeni Bir Yöntem](http://www.dr.com.tr/kitap/turkiye-turkcesi-turkce-ogretiminde-yeni-bir-yontem/fuat-bozkurt/egitim-basvuru/dilbilimi-etimoloji/urunno=0000000166743)
 * [Sony'deki Devrimciler](http://www.pttkitap.com/kitap/sony-deki-devrimciler-p774927.html)
 * [Sinyaller ve Sistemler](http://www.pttkitap.com/kitap/sinyaller-ve-sistemler-2-p749476.html)
+* [Sinyaller ve Sistemler](http://www.tdk.com.tr/Sinyaller-ve-Sistemler_5715.html)
 * [Opengl ve Glut İle Oyun Programcılığına Giriş](http://www.kitapyurdu.com/kitap/default.asp?id=100668)
 * [Kod Kitabı](http://www.kitapyurdu.com/kitap/default.asp?id=84724)
 * [Her Yönüyle HTML5](http://www.dr.com.tr/Kitap/Her-Yonuyle-HTML5/Ibrahim-Celikbilek/Egitim-Basvuru/Bilgisayar/urunno=0000000367382)
