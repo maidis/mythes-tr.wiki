@@ -65,6 +65,7 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Her Yönüyle HTML5](http://www.dr.com.tr/Kitap/Her-Yonuyle-HTML5/Ibrahim-Celikbilek/Egitim-Basvuru/Bilgisayar/urunno=0000000367382)
 * [İşletim Sistemleri ve Sistem Programlama](http://www.pttkitap.com/kitap/isletim-sistemleri-ve-sistem-programlama-p772622.html)
 * [Veri Yapıları ve Algoritmalar](http://www.dr.com.tr/Kitap/Veri-Yapilari-ve-Algoritmalar//Egitim-Basvuru/Bilgisayar/urunno=0000000163587)
+* [Çizgilerin Gücü Adı](http://www.dr.com.tr/kitap/cizgilerin-gucu-adina/kayra-keri-kupcu/cizgi-roman/urunno=0000000422480)
 
 
 **İletişim bilgileri**
