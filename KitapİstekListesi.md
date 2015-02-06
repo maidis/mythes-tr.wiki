@@ -5,7 +5,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Anlamdaş ve Karşıt Anlamlı Kelimeler Sözlüğü](http://www.nadirkitap.com/anlamdas-ve-karsit-anlamli-kelimeler-sozlugu-demir-gurkok-baydar-senkul-kilavuz-kitap3982222.html)
 * [Python](http://www.dr.com.tr/Kitap/Python/Firat-Ozgul/Egitim-Basvuru/Bilgisayar/urunno=0000000324396)
 * [Gömülü Linux Sistemleri](http://www.dr.com.tr/Kitap/Gomulu-Linux-Sistemleri/Nazim-Koc/Egitim-Basvuru/Bilgisayar/urunno=0000000374677)
-* [Bilgisayar Sistemleri Mimarisi](http://www.dr.com.tr/Kitap/Bilgisayar-Sistemleri-Mimarisi/MMorris-Mano/Egitim-Basvuru/Bilgisayar/urunno=0000000124176)
 * [Kaliteli Yazılım nasıl Geliştirilir?](http://www.dr.com.tr/Kitap/Kaliteli-Yazilim-nasil-Gelistirilir-?/Hakan-Atbas/Egitim-Basvuru/Bilgisayar/urunno=0000000402741)
 * [Dijital Oyunlarda Şiddet](http://www.dr.com.tr/Kitap/Dijital-Oyunlarda-Siddet/Deniz-Yengin/Egitim-Basvuru/Bilgisayar/urunno=0000000403483)
 * [C++ Programlama Dili](http://www.dr.com.tr/Kitap/C-Programlama-Dili/Mustafa-Dikici/Egitim-Basvuru/Bilgisayar/urunno=0000000379638)
@@ -15,7 +14,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Dexter Karanlıkta](http://www.dr.com.tr/Kitap/Dexter-Karanlikta/Jeff-Lindsay/Edebiyat/Roman/Korku-Gerilim/urunno=0000000352874)
 * [Akıllı Tasarım Dexter](http://www.dr.com.tr/Kitap/Akilli-Tasarim-DEXTER/Jeff-Lindsay/Edebiyat/Roman/Korku-Gerilim/urunno=0000000421513)
 * [Yüzme : Fizyoloji Mekanik Metod](http://www.pandora.com.tr/urun/yuzme-fizyoloji-mekanik-metod/92432)
-* [Yalnızca Eğlenmek İçin](http://www.dr.com.tr/Kitap/Yalnizca-Eglenmek-Icin/David-Diamond/Edebiyat/Dunya-Gunluk-Ani/urunno=0000000185440)
 * [Buz ve Ateşin Şarkısı](http://www.dr.com.tr/Catalog/Products/Search?productName=Buz%20ve%20Ate%C5%9Fin%20%C5%9Eark%C4%B1s%C4%B1&categoryId=0)
 * [Türk Dil Bilgisi](http://www.dr.com.tr/Kitap/Turk-Dil-Bilgisi/Jean-Deny/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000392018)
 * [Türkçe Dilbilgisi](http://www.dr.com.tr/Kitap/Turkce-Dilbilgisi/Mehmet-Hengirmen/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000143200)
@@ -65,7 +63,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Her Yönüyle HTML5](http://www.dr.com.tr/Kitap/Her-Yonuyle-HTML5/Ibrahim-Celikbilek/Egitim-Basvuru/Bilgisayar/urunno=0000000367382)
 * [İşletim Sistemleri ve Sistem Programlama](http://www.pttkitap.com/kitap/isletim-sistemleri-ve-sistem-programlama-p772622.html)
 * [Veri Yapıları ve Algoritmalar](http://www.dr.com.tr/Kitap/Veri-Yapilari-ve-Algoritmalar//Egitim-Basvuru/Bilgisayar/urunno=0000000163587)
-* [Çizgilerin Gücü Adı](http://www.dr.com.tr/kitap/cizgilerin-gucu-adina/kayra-keri-kupcu/cizgi-roman/urunno=0000000422480)
 
 
 **İletişim bilgileri**
