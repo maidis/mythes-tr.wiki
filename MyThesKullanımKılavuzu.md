@@ -1,9 +1,9 @@
-[MyThes](http://sourceforge.net/projects/hunspell/files/MyThes/), yapılandırılmış bir metin dosyası ve bir indeks dosyası kullanan basit bir eşanlamlılar sözlüğüdür. Sorgulanan kelime veya kelime grubu için [ikilik arama](http://tr.wikipedia.org/wiki/%C4%B0kili_arama_algoritmas%C4%B1) yapılır ve kelime hakkında bilgiler, anlamlar ve eşanlamlı kelimeler döndürülür. Konu hakkında daha fazla bilgi için Ekşi Sözlük'teki [thesaurus](http://www.eksisozluk.com/show.asp?t=thesaurus) başlığına ve Vikipedi'deki [Tesarus](http://tr.wikipedia.org/wiki/Tesarus) maddesine bakabilirsiniz.
+[MyThes](http://sourceforge.net/projects/hunspell/files/MyThes/), yapılandırılmış bir metin dosyası ve bir indeks dosyası kullanan basit bir eşanlamlılar sözlüğüdür. Sorgulanan kelime veya kelime grubu için [ikilik arama](http://tr.wikipedia.org/wiki/%C4%B0kili_arama_algoritmas%C4%B1) yapılır ve kelime hakkında bilgiler, anlamlar ve eşanlamlı kelimeler döndürülür. Konu hakkında daha çok bilgi için Ekşi Sözlük'teki [thesaurus](http://www.eksisozluk.com/show.asp?t=thesaurus) başlığına ve Vikipedi'deki [Tesarus](http://tr.wikipedia.org/wiki/Tesarus) maddesine bakabilirsiniz.
 
 
 # MyThes'in Özellikleri
 
-MyThes ilk olarak [OpenOffice.org](http://www.openoffice.org/lingucomponent/thesaurus.html)'da eşanlamlı kelimeler sözlüğü sunmak için geliştirilmeye başlanmış bir projedir. Başlıca özellikleri arasında aşağıdakiler sıralabilir:
+MyThes ilk olarak [OpenOffice.org](http://www.openoffice.org/lingucomponent/thesaurus.html)'da eşanlamlı kelimeler sözlüğü sunmak için geliştirilmeye başlanmış bir projedir. Başlıca özellikleri arasında aşağıdakiler sıralanabilir:
 
 * LibreOffice, OpenOffice, AbiWord, Pspell vb. uygulamalarla kolayca iletişim kurulabilmesi için C ile yazılmıştır
 * Pek çok platform üzerinde kullanılabilir yapıdadır
