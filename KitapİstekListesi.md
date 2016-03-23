@@ -2,7 +2,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 
 # maidis
 * ~~[Türkçe'de Yakın ve Karşıt Anlamlılar Sözlüğü](http://www.idefix.com/kitap/turkcede-yakin-ve-karsit-anlamlilar-sozlugu-ozcan-yalim/tanim.asp?sid=O3CM2LMYDT1EYTLTXRZ8)~~
-* [Anlamdaş ve Karşıt Anlamlı Kelimeler Sözlüğü](http://www.nadirkitap.com/anlamdas-ve-karsit-anlamli-kelimeler-sozlugu-demir-gurkok-baydar-senkul-kilavuz-kitap3982222.html)
 * [Python](http://www.dr.com.tr/Kitap/Python/Firat-Ozgul/Egitim-Basvuru/Bilgisayar/urunno=0000000324396)
 * [Gömülü Linux Sistemleri](http://www.dr.com.tr/Kitap/Gomulu-Linux-Sistemleri/Nazim-Koc/Egitim-Basvuru/Bilgisayar/urunno=0000000374677)
 * [Kaliteli Yazılım nasıl Geliştirilir?](http://www.dr.com.tr/Kitap/Kaliteli-Yazilim-nasil-Gelistirilir-?/Hakan-Atbas/Egitim-Basvuru/Bilgisayar/urunno=0000000402741)
