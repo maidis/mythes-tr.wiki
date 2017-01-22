@@ -33,8 +33,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [XNA ile Oyun Programlama](http://www.dr.com.tr/Kitap/XNA-ile-Oyun-Programlama/Ahmet-Vural/Egitim-Basvuru/Bilgisayar/urunno=0000000353870)
 * [Temel Özellikleriyle Çizgi Canlandırma](http://www.dr.com.tr/Kitap/Temel-Ozellikleriyle-Cizgi-Canlandirma/Mehmet-Naci-Dedeal/Egitim-Basvuru/Bilgisayar/urunno=0000000071162)
 * [Dijital Oyunlar](http://www.dr.com.tr/Kitap/Dijital-Oyunlar/Gulin-Terek-Unal/Egitim-Basvuru/Bilgisayar/urunno=0000000371690)
-* [Böbrek Fizyopatolojisi](http://www.dr.com.tr/Kitap/Bobrek-Fizyopatolojisi//Egitim-Basvuru/Ders-Kitaplari/urunno=0000000516982)
-* [Vander'in Böbrek Fizyolojisi](http://www.dr.com.tr/Kitap/Vanderin-Bobrek-Fizyolojisi//Egitim-Basvuru/Ders-Kitaplari/urunno=0000000514154)
 * [C Programlama Dili](http://www.kitapyurdu.com/kitap/default.asp?id=630879)
 * [Arduino](http://www.dr.com.tr/Kitap/Arduino/Coskun-Tasdemir/Egitim-Basvuru/Bilgisayar/urunno=0000000387938)
 * [Artvin Yer Adları Sözlüğü](http://www.dr.com.tr/Kitap/Artvin-Yer-Adlari-Sozlugu/Taner-Artvinli/Egitim-Basvuru/Sozluk/urunno=0000000451210)
@@ -49,11 +47,10 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Oktay Rıfat Bütün Şiirleri 1 (e-kitap)](http://www.dr.com.tr/Kitap/Oktay-Rifat-Butun-Siirleri-1/Oktay-Rifat/Edebiyat/Siir/Turk-Siiri/urunno=0000000354093)
 * [Pratik C++ Programlama](http://www.idefix.com/kitap/pratik-c-programlama-steve-oualline/tanim.asp?sid=GPMZV8NWKC5CE9YU6CJJ)
 * [Türkiye Türkçesi- Türkçe Öğretiminde Yeni Bir Yöntem](http://www.dr.com.tr/kitap/turkiye-turkcesi-turkce-ogretiminde-yeni-bir-yontem/fuat-bozkurt/egitim-basvuru/dilbilimi-etimoloji/urunno=0000000166743)
-* [Sinyaller ve Sistemler](http://www.pttkitap.com/kitap/sinyaller-ve-sistemler-2-p749476.html)
+* [Sinyaller ve Sistemler](http://www.tdk.com.tr/Sinyaller-ve-Sistemler_9972.html)
 * [Sinyaller ve Sistemler](http://www.tdk.com.tr/Sinyaller-ve-Sistemler_5715.html)
 * [Opengl ve Glut İle Oyun Programcılığına Giriş](http://www.kitapyurdu.com/kitap/default.asp?id=100668)
 * [Kod Kitabı](http://www.kitapyurdu.com/kitap/default.asp?id=84724)
-* [İşletim Sistemleri ve Sistem Programlama](http://www.pttkitap.com/kitap/isletim-sistemleri-ve-sistem-programlama-p772622.html)
 * [Veri Yapıları ve Algoritmalar](http://www.dr.com.tr/Kitap/Veri-Yapilari-ve-Algoritmalar//Egitim-Basvuru/Bilgisayar/urunno=0000000163587)
 
 
