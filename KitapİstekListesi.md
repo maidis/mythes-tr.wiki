@@ -33,7 +33,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [XNA ile Oyun Programlama](http://www.dr.com.tr/Kitap/XNA-ile-Oyun-Programlama/Ahmet-Vural/Egitim-Basvuru/Bilgisayar/urunno=0000000353870)
 * [Temel Özellikleriyle Çizgi Canlandırma](http://www.dr.com.tr/Kitap/Temel-Ozellikleriyle-Cizgi-Canlandirma/Mehmet-Naci-Dedeal/Egitim-Basvuru/Bilgisayar/urunno=0000000071162)
 * [Dijital Oyunlar](http://www.dr.com.tr/Kitap/Dijital-Oyunlar/Gulin-Terek-Unal/Egitim-Basvuru/Bilgisayar/urunno=0000000371690)
-* [C Programlama Dili](http://www.kitapyurdu.com/kitap/default.asp?id=630879)
 * [Arduino](http://www.dr.com.tr/Kitap/Arduino/Coskun-Tasdemir/Egitim-Basvuru/Bilgisayar/urunno=0000000387938)
 * [Artvin Yer Adları Sözlüğü](http://www.dr.com.tr/Kitap/Artvin-Yer-Adlari-Sozlugu/Taner-Artvinli/Egitim-Basvuru/Sozluk/urunno=0000000451210)
 * [Bir Şeyler Olacak Yarın - Tüm Şiirler (e-kitap)](http://www.dr.com.tr/Kitap/Bir-Seyler-Olacak-Yarin-Tum-Siirler/Bulent-Ecevit/Edebiyat/Siir/Turk-Siiri/urunno=0000000394927)
