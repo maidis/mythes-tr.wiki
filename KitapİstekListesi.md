@@ -8,7 +8,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Dijital Oyunlarda Şiddet](http://www.dr.com.tr/Kitap/Dijital-Oyunlarda-Siddet/Deniz-Yengin/Egitim-Basvuru/Bilgisayar/urunno=0000000403483)
 * [Haber Çeviri Teknikleri (İngilizce-Türkçe)](http://www.dr.com.tr/Kitap/Haber-Ceviri-Teknikleri-Ingilizce-Turkce-/Aynur-Ozgur-Tattersall/Foreign-Languages/Language/Grammar-and-Vocabulary/urunno=0000000393339)
 * [İngilizce Çeviri Kılavuzu](http://www.dr.com.tr/Kitap/Ingilizce-Ceviri-Kilavuzu-key/Ismail-Boztas/Foreign-Languages/Language/Phrase-Book-and-Language/urunno=0000000168852)
-* [Yüzme : Fizyoloji Mekanik Metod](http://www.pandora.com.tr/urun/yuzme-fizyoloji-mekanik-metod/92432)
 * [Buz ve Ateşin Şarkısı](http://www.dr.com.tr/Catalog/Products/Search?productName=Buz%20ve%20Ate%C5%9Fin%20%C5%9Eark%C4%B1s%C4%B1&categoryId=0)
 * [Türk Dil Bilgisi](http://www.dr.com.tr/Kitap/Turk-Dil-Bilgisi/Jean-Deny/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000392018)
 * [Türkçe Dilbilgisi](http://www.dr.com.tr/Kitap/Turkce-Dilbilgisi/Mehmet-Hengirmen/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000143200)
