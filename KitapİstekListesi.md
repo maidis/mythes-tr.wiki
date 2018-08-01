@@ -35,7 +35,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Arduino](http://www.dr.com.tr/Kitap/Arduino/Coskun-Tasdemir/Egitim-Basvuru/Bilgisayar/urunno=0000000387938)
 * [Artvin Yer Adları Sözlüğü](http://www.dr.com.tr/Kitap/Artvin-Yer-Adlari-Sozlugu/Taner-Artvinli/Egitim-Basvuru/Sozluk/urunno=0000000451210)
 * [Bir Şeyler Olacak Yarın - Tüm Şiirler (e-kitap)](http://www.dr.com.tr/Kitap/Bir-Seyler-Olacak-Yarin-Tum-Siirler/Bulent-Ecevit/Edebiyat/Siir/Turk-Siiri/urunno=0000000394927)
-* [Bütün Şiirleri - Enver Gökçe (e-kitap)](http://www.dr.com.tr/Kitap/Butun-Siirleri-Enver-Gokce/Enver-Gokce/Edebiyat/Siir/Turk-Siiri/urunno=0000000433966)
 * [Catullus - Bütün Şiirleri (e-kitap)](http://www.dr.com.tr/Kitap/Catullus-Butun-Siirleri/Catullus/Edebiyat/Siir/Dunya-Siiri/urunno=0000000359188)
 * [Dilaver Cebeci Bütün Şiirleri (e-kitap)](http://www.dr.com.tr/Kitap/Dilaver-Cebeci-Butun-Siirleri/Dilaver-Cebeci/Edebiyat/Siir/Turk-Siiri/urunno=0000000348218)
 * [Otuz Beş Yaş - Bütün Şiirleri (e-kitap)](http://www.dr.com.tr/Kitap/Otuz-Bes-Yas-Butun-Siirleri/Cahit-Sitki-Taranci/Edebiyat/Siir/Turk-Siiri/urunno=0000000591251)
