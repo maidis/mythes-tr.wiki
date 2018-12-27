@@ -5,3 +5,9 @@ Burada mythes-tr'nin kullanıldığı çeşitli çalışmaları görebilirsiniz.
 * [Wordnet ve Bilgisayar Ağ Terimleri Sözlüğünün Oluşturulması](http://ab.org.tr/ab16/bildiri/21.pdf) | [Sunu dosyası](http://ab.org.tr/ab16/sunum/21.pptx)
 * [Conceptual analysis studies in Turkish tests and suggestions to solve the computer network terms lexicon](http://sproc.org/ojs/index.php/gjit/article/download/1932/2113)
 * [trSynonym](https://github.com/eckucukoglu/trSynonym)
+
+Sadece kelime listesi gibi doğrudan bu projeye ait olmayan kaynakların kullanıldığı projeler:
+
+* [anatomy_of_turkish_words: Analyze position and frequency of letters in Turkish words](https://github.com/canholyavkin/anatomy_of_turkish_words)
+* [Super Bulmaca.ipynb](https://github.com/armanboyaci/notebooks/blob/master/Super%20Bulmaca.ipynb)
+* [Kelime-Oyunu](https://github.com/DevGenox/Kelime-Oyunu)
