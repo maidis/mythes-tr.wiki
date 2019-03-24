@@ -80,6 +80,8 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Zaman Tüneli - Tarih İçinde Yolculuk](http://www.kitapyurdu.com/kitap/zaman-tuneli-amp-tarih-icinde-yolculuk/414091.html)
 * [Zerre - Bütün Şiirleri](http://www.kitapyurdu.com/kitap/zerre-amp-butun-siirleri/240382.html)
 * [Bilim Kurgu Sinemasını Okumak Göstergebilimsel Yaklaşım](https://www.kitapyurdu.com/kitap/bilim-kurgu-sinemasini-okumak-amp-gostergebilimsel-yaklasim/329008.html)
+* [Kayıp Dünya - Sir Arthur Conan Doyle](https://kidega.com/kitap/kayip-dunya-162131/detay)
+* [Jurassic Park - Michael Crichton ](https://www.kitapyurdu.com/kitap/jurassic-park/7796.html)
 
 **İletişim bilgileri**
 
