@@ -4,7 +4,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * ~~[Türkçe'de Yakın ve Karşıt Anlamlılar Sözlüğü](http://www.idefix.com/kitap/turkcede-yakin-ve-karsit-anlamlilar-sozlugu-ozcan-yalim/tanim.asp?sid=O3CM2LMYDT1EYTLTXRZ8)~~
 * [Haber Çeviri Teknikleri (İngilizce-Türkçe)](http://www.dr.com.tr/Kitap/Haber-Ceviri-Teknikleri-Ingilizce-Turkce-/Aynur-Ozgur-Tattersall/Foreign-Languages/Language/Grammar-and-Vocabulary/urunno=0000000393339)
 * [İngilizce Çeviri Kılavuzu](http://www.dr.com.tr/Kitap/Ingilizce-Ceviri-Kilavuzu-key/Ismail-Boztas/Foreign-Languages/Language/Phrase-Book-and-Language/urunno=0000000168852)
-* [Türk Dil Bilgisi](http://www.dr.com.tr/Kitap/Turk-Dil-Bilgisi/Jean-Deny/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000392018)
 * [Türkçe Dilbilgisi](http://www.dr.com.tr/Kitap/Turkce-Dilbilgisi/Mehmet-Hengirmen/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000143200)
 * [Türk Dili](http://www.dr.com.tr/Kitap/Turk-Dili/Kemal-Ates/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000250369)
 * [Ana Yazım Kılavuzu](http://www.dr.com.tr/Kitap/Ana-Yazim-Kilavuzu/Omer-Asim-Aksoy/Egitim-Basvuru/Sozluk/urunno=0000000216459)
@@ -30,7 +29,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Oktay Rıfat Bütün Şiirleri 2 (e-kitap)](https://www.dr.com.tr/ekitap/oktay-rfat-butun-siirleri-2-ekp)
 * [Türkiye Türkçesi- Türkçe Öğretiminde Yeni Bir Yöntem](http://www.dr.com.tr/kitap/turkiye-turkcesi-turkce-ogretiminde-yeni-bir-yontem/fuat-bozkurt/egitim-basvuru/dilbilimi-etimoloji/urunno=0000000166743)
 * [Veri Yapıları ve Algoritmalar](http://www.dr.com.tr/Kitap/Veri-Yapilari-ve-Algoritmalar//Egitim-Basvuru/Bilgisayar/urunno=0000000163587)
-* [Dil ve Anlatım Bozuklukları - İsa Güleç](http://www.dr.com.tr/Kitap/Dil-ve-Anlatim-Bozukluklari/Isa-Gulec/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000620778)
 * [Osmanlıca,Türkçe,Uydurmaca - Peyami Safa](http://www.dr.com.tr/Kitap/Osmanlica-Turkce-Uydurmaca-objektif-1-/Peyami-Safa/Edebiyat/Deneme-Yazin/urunno=0000000227681)
 * [Tane Tane Simültane - Belkıs Çorakçı Dişbudak](https://www.nadirkitap.com/tane-tane-simultane-belkis-corakci-disbudak-kitap8443540.html)
 * [Ablam Uzak Ülkede](https://www.kitapyurdu.com/kitap/ikisi-amp-portakal-turta-bir-de-kirpi--ablam-uzak-ulkede/299695.html&filter_name=Ablam%20Uzak%20%C3%9Clkede)
