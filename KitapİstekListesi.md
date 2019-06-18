@@ -16,7 +16,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Dilim Dilim Anadilim](http://www.idefix.com/kitap/dilim-dilim-anadilim-feyza-hepcilingirler/tanim.asp?sid=YS8WNB427D5D1GK6YQWZ)
 * [Türkçeyi Türkçe Konuşmak](http://www.dr.com.tr/kitap/turkceyi-turkce-konusmak/akin-onen/egitim-basvuru/dilbilimi-etimoloji/urunno=0000000158401)
 * [Doğru Türkçe](https://www.kitapyurdu.com/kitap/dogru-turkce/5508.html)
-* [Türkçe Bilen Aranıyor](http://www.idefix.com/kitap/turkce-bilen-araniyor-ciltli-nejat-muallimoglu/tanim.asp?sid=GOOWPJPYHT3LG6XCGK1M)
 * [Sözün Doğrusu](https://www.kitapyurdu.com/kitap/sozun-dogrusu-1/275599.html)
 * [Trajik Başarı / Türk Dil Reformu](http://www.kitapyurdu.com/kitap/default.asp?id=117146)
 * [Dijital Oyunlar](http://www.dr.com.tr/Kitap/Dijital-Oyunlar/Gulin-Terek-Unal/Egitim-Basvuru/Bilgisayar/urunno=0000000371690)
