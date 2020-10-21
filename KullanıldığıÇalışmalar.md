@@ -11,3 +11,7 @@ Sadece kelime listesi gibi doğrudan bu projeye ait olmayan kaynakların kullan�
 * [anatomy_of_turkish_words: Analyze position and frequency of letters in Turkish words](https://github.com/canholyavkin/anatomy_of_turkish_words)
 * [Super Bulmaca.ipynb](https://github.com/armanboyaci/notebooks/blob/master/Super%20Bulmaca.ipynb)
 * [Kelime-Oyunu](https://github.com/DevGenox/Kelime-Oyunu)
+* [common-word](https://github.com/kyzn/common-word)
+* [kelimeAyiklama](https://github.com/ozanbatuhanozdal/kelimeAyiklama)
+* [KelimeBul](https://github.com/gktnkrdg/kelimebul)
+* [ASPNET-JS-10fastfingers](https://github.com/maxmanusv1/ASPNET-JS-10fastfingers)
