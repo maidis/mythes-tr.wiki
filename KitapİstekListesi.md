@@ -2,10 +2,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 
 # maidis
 * ~~[Türkçe'de Yakın ve Karşıt Anlamlılar Sözlüğü](http://www.idefix.com/kitap/turkcede-yakin-ve-karsit-anlamlilar-sozlugu-ozcan-yalim/tanim.asp?sid=O3CM2LMYDT1EYTLTXRZ8)~~
-* [Haber Çeviri Teknikleri (İngilizce-Türkçe)](http://www.dr.com.tr/Kitap/Haber-Ceviri-Teknikleri-Ingilizce-Turkce-/Aynur-Ozgur-Tattersall/Foreign-Languages/Language/Grammar-and-Vocabulary/urunno=0000000393339)
-* [İngilizce Çeviri Kılavuzu](http://www.dr.com.tr/Kitap/Ingilizce-Ceviri-Kilavuzu-key/Ismail-Boztas/Foreign-Languages/Language/Phrase-Book-and-Language/urunno=0000000168852)
-* [Türkçe Dilbilgisi](http://www.dr.com.tr/Kitap/Turkce-Dilbilgisi/Mehmet-Hengirmen/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000143200)
-* [Türk Dili](http://www.dr.com.tr/Kitap/Turk-Dili/Kemal-Ates/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000250369)
 * [Ana Yazım Kılavuzu](http://www.dr.com.tr/Kitap/Ana-Yazim-Kilavuzu/Omer-Asim-Aksoy/Egitim-Basvuru/Sozluk/urunno=0000000216459)
 * ~~[Dil Yanlışları](http://www.dr.com.tr/Kitap/Dil-Yanlislari/Omer-Asim-Aksoy/Egitim-Basvuru/Dilbilimi-Etimoloji/urunno=0000000276791)~~
 * [Çocuk Yazını Çevirisine Yaklaşımlar](https://www.kitapyurdu.com/kitap/cocuk-yazini-cevirisine-yaklasimlar/271583.html)
@@ -18,7 +14,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Doğru Türkçe](https://www.kitapyurdu.com/kitap/dogru-turkce/5508.html)
 * [Sözün Doğrusu](https://www.kitapyurdu.com/kitap/sozun-dogrusu-1/275599.html)
 * [Trajik Başarı / Türk Dil Reformu](http://www.kitapyurdu.com/kitap/default.asp?id=117146)
-* [Dijital Oyunlar](http://www.dr.com.tr/Kitap/Dijital-Oyunlar/Gulin-Terek-Unal/Egitim-Basvuru/Bilgisayar/urunno=0000000371690)
 * [Artvin Yer Adları Sözlüğü](http://www.dr.com.tr/Kitap/Artvin-Yer-Adlari-Sozlugu/Taner-Artvinli/Egitim-Basvuru/Sozluk/urunno=0000000451210)
 * [Catullus - Bütün Şiirleri (e-kitap)](http://www.dr.com.tr/Kitap/Catullus-Butun-Siirleri/Catullus/Edebiyat/Siir/Dunya-Siiri/urunno=0000000359188)
 * [Kedileri Severken Ağlayınız (e-kitap)](https://www.dr.com.tr/ekitap/kedileri-severken-aglaynz)
