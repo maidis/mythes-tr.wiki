@@ -29,7 +29,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Kahvehane Şiirleri / Coffeehouse Poems](http://www.kitapyurdu.com/kitap/kahvehane-siirleri--coffeehouse-poems/51042.html)
 * [Kırk Yedi'liler](http://www.kitapyurdu.com/kitap/kirk-yedililer/12148.html)
 * [Kıymetli Taşlar / Dört Hollandalı / Misafir / Açık Pencere](http://www.nadirkitap.com/kiymetli-taslar-dort-hollandali-misafir-acik-pencere-e-zola-s-maugham-elin-pelin-saki-kitap3660175.html)
-* [Kipling'den Sevilen Çocuk Hikayeleri](http://www.kitapyurdu.com/kitap/kiplingden-sevilen-cocuk-hikayeleri/296749.html)
 * [Kon-Tiki - Pasifik'te 101 Gün](http://www.kitapyurdu.com/kitap/kontiki-amp-pasifikte-101-gun/316266.html)
 * [Leopar](http://www.kitapyurdu.com/kitap/leopar/12916.html)
 * [Nahide: Yarım Kalan Mucize](http://www.kitapyurdu.com/kitap/nahide-yarim-kalan-mucize/285094.html)
@@ -40,7 +39,6 @@ Proje üyeleri ve hediye edebileceğiniz kitaplar aşağıda listelenmiştir.
 * [Tavşan Peter'in Bütün Maceraları](http://www.kitapyurdu.com/kitap/tavsan-peterin-butun-maceralari/99125.html)
 * [Yürekle Bakmak](http://www.nadirkitap.com/kitapara_sonuc.php?kelime=Y%DCREKLE+BAKMAK&anasayfaara=ARA)
 * [Zaman Tüneli - Tarih İçinde Yolculuk](https://www.amazon.com.tr/Zaman-T%C3%BCneli-Ciltli-Peter-Goes/dp/6051920277)
-* [Zerre - Bütün Şiirleri](http://www.kitapyurdu.com/kitap/zerre-amp-butun-siirleri/240382.html)
 * [Jurassic Park - Michael Crichton ](https://www.kitapyurdu.com/kitap/jurassic-park/7796.html)
 
 **İletişim bilgileri**
